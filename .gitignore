@@ -1,0 +1,12 @@
+node_modules
+.next
+dist
+.turbo
+.env
+.cache
+.data
+__pycache__
+.venv
+test-results
+playwright-report
+*.tsbuildinfo

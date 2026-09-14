@@ -1,0 +1,67 @@
+[
+  {
+    "seconds": 11,
+    "caption": "QeemahFlow local POC — fictional data only. From evidence collection to official certification handoff.",
+    "narration": "Welcome to QeemahFlow. This local proof of concept follows a fictional service company from evidence collection through the official certification handoff."
+  },
+  {
+    "seconds": 11,
+    "caption": "Role-scoped company workspace: Amal Hassan, company owner.",
+    "narration": "Amal Hassan enters the company workspace. Access is role-scoped, and every action is associated with the correct company and reporting period."
+  },
+  {
+    "seconds": 11,
+    "caption": "A legal entity and reporting-period case establish the preparation scope.",
+    "narration": "A legal entity and reporting-period case establish the preparation scope. The case profile determines the evidence requirements to collect."
+  },
+  {
+    "seconds": 14,
+    "caption": "Fictional AED financial evidence is uploaded, versioned, scanned and parsed locally.",
+    "narration": "The company uploads fictional AED financial evidence. QeemahFlow versions the original, scans it locally and extracts traceable financial fields for human review."
+  },
+  {
+    "seconds": 12,
+    "caption": "A reviewer approves extracted values against the source document.",
+    "narration": "Each extracted value retains its source document and status. A human reviewer approves material values only after comparing them with the submitted evidence."
+  },
+  {
+    "seconds": 14,
+    "caption": "Validation checks evidence completeness, identity and reporting period, and reconciliation.",
+    "narration": "Validation checks evidence completeness, entity and reporting-period matching, and financial reconciliation. This preparation check does not invent a final ICV score."
+  },
+  {
+    "seconds": 32,
+    "caption": "MoIAT-published ICV formula framework — displayed for source awareness; this POC keeps scoring review-gated.",
+    "narration": "MoIAT publishes formula frameworks for goods manufacturers and service providers. The published components include manufacturing cost or third-party spend, general formula, investment, ITTI linkage, Emiratisation, expatriate contribution, ICV bonus, and a technology or sustainability bonus. The authoritative workbook, its eligibility rules and rounding remain review-gated in this proof of concept."
+  },
+  {
+    "seconds": 12,
+    "caption": "An immutable preparation snapshot separates creation, independent review and company sign-off.",
+    "narration": "When evidence is ready, the company locks an immutable preparation snapshot. Independent review and company sign-off are separated from preparation."
+  },
+  {
+    "seconds": 12,
+    "caption": "Explicit, expiring consent gives the selected certifying body preliminary case access.",
+    "narration": "The company grants explicit, time-limited consent to a selected certifying body. The certifying-body workspace receives only authorised case evidence."
+  },
+  {
+    "seconds": 12,
+    "caption": "The CB raises an evidence-anchored query; the company responds in the same auditable case record.",
+    "narration": "The certifying-body reviewer raises an evidence-anchored query. The company response stays with the same auditable case record, preserving context and accountability."
+  },
+  {
+    "seconds": 21,
+    "caption": "Official certification is external: MoIAT service path → select audit firm → submit information → field audit → receive ICV certificate.",
+    "narration": "Official certification happens outside QeemahFlow. MoIAT's service path is to log in or register, apply for ICV certification, select an audit firm, submit information, pay applicable fees, complete the field audit, and receive the ICV certificate."
+  },
+  {
+    "seconds": 16,
+    "caption": "QeemahFlow records an externally issued certificate and its verification status; it never creates or claims one.",
+    "narration": "After an authorised certifying body issues a certificate through the official process, QeemahFlow can record the external file, metadata and verification status. It never creates or claims an official certificate."
+  },
+  {
+    "seconds": 15,
+    "caption": "Preparation complete. Official scoring and certificate issuance remain with authorised practitioners and MoIAT.",
+    "narration": "This completes the preparation journey: evidence, review, validation, sign-off and controlled handoff. Official scoring and certificate issuance remain with authorised practitioners and MoIAT."
+  }
+]

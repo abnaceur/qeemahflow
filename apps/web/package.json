@@ -1,0 +1,25 @@
+{
+  "name": "@qeemah/web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.3.4",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "@qeemah/contracts": "workspace:*",
+    "@qeemah/i18n": "workspace:*",
+    "@qeemah/ui": "workspace:*",
+    "lucide-react": "latest",
+    "@fontsource/inter": "latest",
+    "@fontsource/noto-sans-arabic": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest"
+  }
+}

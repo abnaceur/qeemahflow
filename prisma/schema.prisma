@@ -1,0 +1,421 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+model Tenant {
+  id String @id @default(uuid()) @db.Uuid
+  name String
+  kind String
+  retentionDays Int @default(730)
+  directoryResourceId String? @db.Uuid
+  directoryBodyName String?
+  verificationReference String?
+  memberships Membership[]
+  entities LegalEntity[]
+  cases IcvCase[]
+}
+model Membership {
+  id String @id @default(uuid()) @db.Uuid
+  subject String
+  email String?
+  active Boolean @default(true)
+  notificationPreferences Json @default("{}")
+  termsAcceptedAt DateTime?
+  termsVersion String?
+  name String
+  role String
+  tenantId String @db.Uuid
+  tenant Tenant @relation(fields: [tenantId], references: [id])
+  @@unique([subject, tenantId])
+}
+model Session {
+  hash String @id
+  membershipId String @db.Uuid
+  kind String @default("DEMO")
+  expiresAt DateTime
+}
+model LegalEntity {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  tenant Tenant @relation(fields: [tenantId], references: [id])
+  name String
+  licence String
+  emirate String
+  legalForm String
+  companyType String
+  industrialLicence String?
+  representative String
+  establishedAt String?
+  branchData Json @default("[]")
+  createdAt DateTime @default(now())
+  cases IcvCase[]
+  @@unique([tenantId, licence])
+  @@unique([id, tenantId])
+}
+model IcvCase {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  tenant Tenant @relation(fields: [tenantId], references: [id])
+  entityId String @db.Uuid
+  entity LegalEntity @relation(fields: [entityId, tenantId], references: [id, tenantId])
+  periodStart String
+  periodEnd String
+  status String @default("DRAFT")
+  version Int @default(1)
+  profile Json
+  legalHold Boolean @default(false)
+  holdReason String?
+  deletedAt DateTime?
+  lockedSnapshotId String? @db.Uuid
+  validation Json?
+  validationVersion Int?
+  ruleSet String @default("national_icv_sep_2025_v1")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  documents Document[]
+  fields ExtractedField[]
+  engagements Engagement[]
+  queries ReviewQuery[]
+  scenarios Scenario[]
+  certificates Certificate[]
+  imports FinancialImport[]
+  snapshots CaseSnapshot[]
+  calculations CalculationRun[]
+  requirements RequirementReview[]
+  @@unique([tenantId, entityId, periodStart, periodEnd])
+  @@unique([id, tenantId])
+}
+model Document {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields: [caseId, tenantId], references: [id, tenantId])
+  requirementKey String
+  name String
+  mime String
+  bytes Int
+  sha256 String
+  objectKey String
+  version Int
+  status String
+  uploadedBy String
+  extraction Json?
+  deletedAt DateTime?
+  createdAt DateTime @default(now())
+  fields ExtractedField[]
+  job JobRun?
+  @@unique([caseId, requirementKey, version])
+  @@unique([id, tenantId, caseId])
+  @@index([tenantId, caseId])
+}
+model ExtractedField {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields: [caseId, tenantId], references: [id, tenantId])
+  documentId String @db.Uuid
+  document Document @relation(fields: [documentId, tenantId, caseId], references: [id, tenantId, caseId])
+  key String
+  value String
+  source String
+  confidence Float
+  method String
+  coordinates Json?
+  status String @default("PROPOSED")
+  approvedBy String?
+  approvedAt DateTime?
+  version Int @default(1)
+  history Json @default("[]")
+  createdAt DateTime @default(now())
+  @@index([tenantId, caseId])
+}
+model Engagement {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields: [caseId, tenantId], references: [id, tenantId])
+  cbTenantId String @db.Uuid
+  status String @default("INVITED")
+  reviewerId String? @db.Uuid
+  consentBy String
+  consentText String
+  snapshot Json
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  @@unique([caseId, cbTenantId])
+  @@index([cbTenantId])
+}
+model ReviewQuery {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields: [caseId, tenantId], references: [id, tenantId])
+  authorId String
+  body String
+  anchor String?
+  status String @default("OPEN")
+  responses Json @default("[]")
+  createdAt DateTime @default(now())
+}
+model Scenario {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields: [caseId, tenantId], references: [id, tenantId])
+  name String
+  targetYear Int
+  assumptions Json
+  createdAt DateTime @default(now())
+}
+model Certificate {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields: [caseId, tenantId], references: [id, tenantId])
+  number String
+  score String
+  issuer String
+  issueDate String
+  expiryDate String
+  documentId String @db.Uuid
+  recordedBy String
+  verification String @default("COMPANY_RECORDED_UNVERIFIED")
+  verifiedBy String?
+  verificationReference String?
+  lifecycleStatus String @default("PENDING")
+  origin String @default("EXISTING_EXTERNAL")
+  replacesId String? @db.Uuid
+  verificationEvidenceId String? @db.Uuid
+  verificationUrl String?
+  verifiedAt DateTime?
+  revokedReason String?
+  createdAt DateTime @default(now())
+}
+model AuditEvent {
+  id String @id @default(uuid()) @db.Uuid
+  sequence BigInt @unique @default(autoincrement())
+  tenantId String @db.Uuid
+  caseId String? @db.Uuid
+  actorId String
+  action String
+  targetId String
+  payload Json
+  previousHash String
+  hash String
+  requestId String
+  createdAt DateTime @default(now())
+  @@index([tenantId, caseId])
+}
+model OutboxEvent {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  topic String
+  payload Json
+  createdAt DateTime @default(now())
+  deliveredAt DateTime?
+}
+model JobRun {
+  id String @id @default(uuid()) @db.Uuid
+  documentId String @unique @db.Uuid
+  document Document @relation(fields: [documentId], references: [id])
+  status String @default("QUEUED")
+  attempts Int @default(0)
+  error String?
+  leaseUntil DateTime?
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+}
+
+model AuthChallenge {
+  hash String @id
+  verifier String
+  nonce String
+  expiresAt DateTime
+  invitation String?
+}
+model Invitation {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  email String
+  role String
+  tokenHash String @unique
+  createdBy String
+  status String @default("PENDING")
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  @@index([tenantId])
+}
+model FinancialImport {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields:[caseId,tenantId],references:[id,tenantId])
+  documentId String @db.Uuid
+  kind String
+  mapping Json
+  rows Json
+  errors Json
+  totals Json
+  status String @default("PROPOSED")
+  approvedBy String?
+  approvedAt DateTime?
+  createdAt DateTime @default(now())
+}
+model MappingTemplate {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  name String
+  kind String
+  mapping Json
+  @@unique([tenantId,name])
+}
+model RequirementReview {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields:[caseId,tenantId],references:[id,tenantId])
+  key String
+  status String
+  reason String
+  documentId String? @db.Uuid
+  expiresAt String?
+  reviewedBy String
+  createdAt DateTime @default(now())
+  @@unique([caseId,key])
+}
+model CaseSnapshot {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields:[caseId,tenantId],references:[id,tenantId])
+  caseVersion Int
+  hash String
+  payload Json
+  stage String @default("COMPANY_REVIEW")
+  createdBy String
+  createdAt DateTime @default(now())
+  approvals SnapshotApproval[]
+}
+model SnapshotApproval {
+  id String @id @default(uuid()) @db.Uuid
+  snapshotId String @db.Uuid
+  snapshot CaseSnapshot @relation(fields:[snapshotId],references:[id])
+  actorId String
+  role String
+  decision String
+  declaration String
+  createdAt DateTime @default(now())
+  @@unique([snapshotId,actorId,role])
+}
+model RegulatoryResource {
+  id String @id @default(uuid()) @db.Uuid
+  kind String
+  name String
+  url String
+  checksum String
+  version String
+  language String @default("en")
+  effectiveFrom String
+  status String @default("DRAFT")
+  metadata Json
+  objectKey String?
+  createdBy String
+  retrievedAt DateTime @default(now())
+  approvals ResourceApproval[]
+}
+model ResourceApproval {
+  id String @id @default(uuid()) @db.Uuid
+  resourceId String @db.Uuid
+  resource RegulatoryResource @relation(fields:[resourceId],references:[id])
+  actorId String
+  note String
+  createdAt DateTime @default(now())
+  @@unique([resourceId,actorId])
+}
+model CalculationRun {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  icvCase IcvCase @relation(fields:[caseId,tenantId],references:[id,tenantId])
+  resourceId String @db.Uuid
+  caseVersion Int
+  inputHash String
+  inputs Json
+  result Json
+  createdBy String
+  createdAt DateTime @default(now())
+}
+model Notification {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  membershipId String? @db.Uuid
+  eventId String @unique
+  kind String
+  en String
+  ar String
+  target String?
+  readAt DateTime?
+  readBy Json @default("{}")
+  createdAt DateTime @default(now())
+  @@index([tenantId,createdAt])
+}
+model DeletionRequest {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  requestedBy String
+  reason String
+  status String @default("PENDING")
+  executeAfter DateTime
+  createdAt DateTime @default(now())
+  completedAt DateTime?
+}
+model IdempotencyRecord {
+  id String @id
+  actorId String
+  fingerprint String
+  result Json
+  createdAt DateTime @default(now())
+}
+
+model SupportGrant {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  requestedBy String @db.Uuid
+  reason String
+  status String @default("PENDING")
+  approvedBy String? @db.Uuid
+  approvedAt DateTime?
+  expiresAt DateTime
+  revokedAt DateTime?
+  createdAt DateTime @default(now())
+  @@index([tenantId, caseId])
+  @@index([requestedBy, status])
+}
+
+model AiReview {
+  id String @id @default(uuid()) @db.Uuid
+  tenantId String @db.Uuid
+  caseId String @db.Uuid
+  cbTenantId String @db.Uuid
+  createdBy String
+  caseVersion Int
+  inputHash String
+  model String
+  modelDigest String?
+  skillVersion String
+  status String @default("RUNNING")
+  context Json
+  result Json?
+  decisions Json @default("{}")
+  error String?
+  durationMs Int?
+  createdAt DateTime @default(now())
+  completedAt DateTime?
+  @@index([tenantId, caseId, cbTenantId, createdAt])
+  @@index([status, createdAt])
+}

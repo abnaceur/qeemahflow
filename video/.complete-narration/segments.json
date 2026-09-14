@@ -1,0 +1,67 @@
+[
+  {
+    "seconds": 15.852,
+    "caption": "End-to-end ICV demo \u00b7 Fictional company and evidence \u00b7 British male synthetic narration",
+    "narration": "Welcome to QeemahFlow. Let's follow a complete ICV demonstration, from company evidence to a sample certificate. The company and records are fictional, and this presentation uses a synthetic British voice."
+  },
+  {
+    "seconds": 14.34,
+    "caption": "Company owner workspace \u00b7 Dark theme \u00b7 Role-scoped access",
+    "narration": "We begin as Amal, the company owner. The dark workspace brings the reporting period, evidence readiness and next actions together. Each role has its own responsibilities."
+  },
+  {
+    "seconds": 16.092,
+    "caption": "Al Noor Technical Services \u00b7 FY2025 \u00b7 AED 18.45m revenue \u00b7 43 employees",
+    "narration": "Our example is Al Noor Technical Services, a fictional Abu Dhabi business. It has eighteen point four five million dirhams in revenue, forty-three employees, local suppliers and an export-services contract."
+  },
+  {
+    "seconds": 24.588,
+    "caption": "14 evidence types \u00b7 Financial statements, procurement, payroll, assets, revenue and supporting records",
+    "narration": "Here we add the evidence: financial statements, the trial balance, supplier records, payroll, assets, revenue and supporting schedules. Originals are versioned and scanned. The system extracts values with source references. Industrial licensing and ITTI are explicitly not applicable to this services example."
+  },
+  {
+    "seconds": 17,
+    "caption": "Human review \u00b7 Approve extracted values against their source schedules",
+    "narration": "Now, the extracted numbers need human review. We check the source references and approve the demonstration values. Extraction is not approval: a named user must take responsibility for the reviewed data."
+  },
+  {
+    "seconds": 19,
+    "caption": "Validation \u00b7 Identity, period, evidence completeness and financial reconciliation",
+    "narration": "Validation checks the company identity, reporting period and evidence completeness, then reconciles costs and revenue. Notice the practitioner-review gate remains visible. Passing the data checks does not turn fictional records into valid certification evidence."
+  },
+  {
+    "seconds": 33.852,
+    "caption": "Workbook-based demo estimate: 45.6200% \u00b7 Component breakdown and source cells",
+    "narration": "Let's calculate the demo estimate. The result is forty-five point six two per cent. The cost component uses fifty times weighted supplier spend, plus Emirati cost and sixty per cent of expatriate cost, divided by total included cost, with a cap. Investment, workforce and bonus components follow the linked September twenty twenty-five workbook cells. You can inspect the inputs and provenance. This is an unreviewed translation, not an official score."
+  },
+  {
+    "seconds": 18,
+    "caption": "Lock preparation snapshot \u00b7 Independent reviewer approval \u00b7 Authorised company sign-off",
+    "narration": "Next, we lock the preparation package. Sara performs the independent review, and Layla signs for the company. These separate decisions preserve accountability, while the snapshot fixes the evidence being shared."
+  },
+  {
+    "seconds": 23,
+    "caption": "Published MoIAT CB directory \u00b7 Verify contacts \u00b7 Fictional demo engagement kept separate",
+    "narration": "The company can explore twenty-five contacts from MoIAT's published directory, search by name and open the official verification page. This is a dated informational snapshot. For our demo, we use a separate fictional certifying body, with explicit, time-limited access to the case."
+  },
+  {
+    "seconds": 22,
+    "caption": "CB review \u00b7 Payroll query \u00b7 Company response \u00b7 CB resolution",
+    "narration": "Yousef, the certifying-body reviewer, asks whether payroll agrees with the evidence. The company confirms four point nine eight million dirhams, and the reviewer resolves the query. The question, response and decision stay attached to the same case."
+  },
+  {
+    "seconds": 21,
+    "caption": "CB submits simulated assessment \u00b7 Result returned: 45.6200% \u00b7 No external request sent",
+    "narration": "With the review complete, the certifying body submits the simulated assessment. The application returns the calculated result and a demo reference. No request goes to MoIAT. In a real engagement, the authorised body must complete the official process separately."
+  },
+  {
+    "seconds": 20,
+    "caption": "CB uploads sample certificate \u00b7 Malware scan \u00b7 Company downloads final demonstration record",
+    "narration": "For the final step, the reviewer uploads the sample certificate. It is scanned and stored, then made available to the company. The document clearly says sample, and its score is the demo estimate. It is not valid for procurement."
+  },
+  {
+    "seconds": 18.036,
+    "caption": "Demo complete \u00b7 Evidence \u2192 review \u2192 validation \u2192 estimate \u2192 CB assessment \u2192 sample certificate",
+    "narration": "And that's the complete demonstration: evidence, human review, validation, workbook-based estimation, certifying-body assessment and final document handover. The audit trail remains intact, and official certification stays with the authorised process."
+  }
+]

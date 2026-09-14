@@ -1,0 +1,13 @@
+{
+  "testedAt": "2026-09-09T18:27:20.001Z",
+  "archiveAuthenticated": true,
+  "manifestHashesValid": true,
+  "restoredDatabase": "qeemah_restore_1788978401000",
+  "cases": 40,
+  "auditEvents": 356,
+  "auditChainValid": true,
+  "objectsDecryptedAndHashChecked": 20,
+  "identityVolumeArchiveHashVerified": true,
+  "identityServerRestoreBootTested": true,
+  "isolatedRestore": true
+}

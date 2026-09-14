@@ -1,0 +1,1039 @@
+{
+  "company": "Al Noor Technical Services LLC",
+  "licence": "DEMO-1789115300596",
+  "periodEnd": "2025-12-31",
+  "companyType": "SERVICE_PROVIDER",
+  "fictional": true,
+  "inputs": {
+    "cost.weighted": "3380000",
+    "cost.base": "7800000",
+    "emirati.cost": "720000",
+    "emirati.count": "3",
+    "expat.cost": "4260000",
+    "expat.count": "40",
+    "assets.uae": "1300000",
+    "assets.total": "1460000",
+    "assets.previous_uae": "1100000",
+    "revenue.export": "1200000",
+    "revenue.total": "18450000",
+    "company.within_uae": "1",
+    "technology.itti": "0",
+    "sustainability.certification": "0",
+    "sustainability.policies": "2"
+  },
+  "result": {
+    "score": "45.6200",
+    "components": [
+      {
+        "id": "cost",
+        "name": "Eligible cost contribution",
+        "nameAr": "مساهمة التكاليف المؤهلة",
+        "expression": {
+          "op": "multiply",
+          "args": [
+            {
+              "op": "constant",
+              "value": "50"
+            },
+            {
+              "op": "min",
+              "args": [
+                {
+                  "op": "constant",
+                  "value": "1"
+                },
+                {
+                  "op": "if",
+                  "left": {
+                    "op": "add",
+                    "args": [
+                      {
+                        "op": "input",
+                        "key": "cost.base"
+                      },
+                      {
+                        "op": "input",
+                        "key": "emirati.cost"
+                      },
+                      {
+                        "op": "input",
+                        "key": "expat.cost"
+                      }
+                    ]
+                  },
+                  "comparison": "eq",
+                  "right": {
+                    "op": "constant",
+                    "value": "0"
+                  },
+                  "yes": {
+                    "op": "constant",
+                    "value": "0"
+                  },
+                  "no": {
+                    "op": "divide",
+                    "args": [
+                      {
+                        "op": "add",
+                        "args": [
+                          {
+                            "op": "input",
+                            "key": "cost.weighted"
+                          },
+                          {
+                            "op": "input",
+                            "key": "emirati.cost"
+                          },
+                          {
+                            "op": "multiply",
+                            "args": [
+                              {
+                                "op": "constant",
+                                "value": ".6"
+                              },
+                              {
+                                "op": "input",
+                                "key": "expat.cost"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "op": "add",
+                        "args": [
+                          {
+                            "op": "input",
+                            "key": "cost.base"
+                          },
+                          {
+                            "op": "input",
+                            "key": "emirati.cost"
+                          },
+                          {
+                            "op": "input",
+                            "key": "expat.cost"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx#Page%203%20-Third%20party%20spend!C4",
+        "unrounded": "26.040688575899843506",
+        "value": "26.0407"
+      },
+      {
+        "id": "investment-base",
+        "name": "UAE asset share",
+        "nameAr": "حصة الأصول الإماراتية",
+        "expression": {
+          "op": "multiply",
+          "args": [
+            {
+              "op": "constant",
+              "value": "10"
+            },
+            {
+              "op": "if",
+              "left": {
+                "op": "input",
+                "key": "assets.total"
+              },
+              "comparison": "eq",
+              "right": {
+                "op": "constant",
+                "value": "0"
+              },
+              "yes": {
+                "op": "constant",
+                "value": "0"
+              },
+              "no": {
+                "op": "divide",
+                "args": [
+                  {
+                    "op": "input",
+                    "key": "assets.uae"
+                  },
+                  {
+                    "op": "input",
+                    "key": "assets.total"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx#Page%201%20-%20ICV%20Summary!L31",
+        "unrounded": "8.9041095890410958904",
+        "value": "8.9041"
+      },
+      {
+        "id": "investment-growth",
+        "name": "Investment tier",
+        "nameAr": "شريحة الاستثمار",
+        "expression": {
+          "op": "if",
+          "left": {
+            "op": "input",
+            "key": "assets.uae"
+          },
+          "comparison": "gte",
+          "right": {
+            "op": "constant",
+            "value": "150000000"
+          },
+          "yes": {
+            "op": "constant",
+            "value": "15"
+          },
+          "no": {
+            "op": "if",
+            "left": {
+              "op": "input",
+              "key": "assets.uae"
+            },
+            "comparison": "gte",
+            "right": {
+              "op": "constant",
+              "value": "100000000"
+            },
+            "yes": {
+              "op": "add",
+              "args": [
+                {
+                  "op": "constant",
+                  "value": "10"
+                },
+                {
+                  "op": "if",
+                  "left": {
+                    "op": "constant",
+                    "value": "10000000"
+                  },
+                  "comparison": "eq",
+                  "right": {
+                    "op": "constant",
+                    "value": "0"
+                  },
+                  "yes": {
+                    "op": "constant",
+                    "value": "0"
+                  },
+                  "no": {
+                    "op": "divide",
+                    "args": [
+                      {
+                        "op": "subtract",
+                        "args": [
+                          {
+                            "op": "input",
+                            "key": "assets.uae"
+                          },
+                          {
+                            "op": "constant",
+                            "value": "100000000"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "constant",
+                        "value": "10000000"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "no": {
+              "op": "if",
+              "left": {
+                "op": "input",
+                "key": "assets.uae"
+              },
+              "comparison": "gte",
+              "right": {
+                "op": "constant",
+                "value": "50000000"
+              },
+              "yes": {
+                "op": "add",
+                "args": [
+                  {
+                    "op": "constant",
+                    "value": "5"
+                  },
+                  {
+                    "op": "if",
+                    "left": {
+                      "op": "constant",
+                      "value": "10000000"
+                    },
+                    "comparison": "eq",
+                    "right": {
+                      "op": "constant",
+                      "value": "0"
+                    },
+                    "yes": {
+                      "op": "constant",
+                      "value": "0"
+                    },
+                    "no": {
+                      "op": "divide",
+                      "args": [
+                        {
+                          "op": "subtract",
+                          "args": [
+                            {
+                              "op": "input",
+                              "key": "assets.uae"
+                            },
+                            {
+                              "op": "constant",
+                              "value": "50000000"
+                            }
+                          ]
+                        },
+                        {
+                          "op": "constant",
+                          "value": "10000000"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              "no": {
+                "op": "if",
+                "left": {
+                  "op": "input",
+                  "key": "assets.uae"
+                },
+                "comparison": "gt",
+                "right": {
+                  "op": "constant",
+                  "value": "5000000"
+                },
+                "yes": {
+                  "op": "if",
+                  "left": {
+                    "op": "constant",
+                    "value": "9000000"
+                  },
+                  "comparison": "eq",
+                  "right": {
+                    "op": "constant",
+                    "value": "0"
+                  },
+                  "yes": {
+                    "op": "constant",
+                    "value": "0"
+                  },
+                  "no": {
+                    "op": "divide",
+                    "args": [
+                      {
+                        "op": "subtract",
+                        "args": [
+                          {
+                            "op": "input",
+                            "key": "assets.uae"
+                          },
+                          {
+                            "op": "constant",
+                            "value": "5000000"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "constant",
+                        "value": "9000000"
+                      }
+                    ]
+                  }
+                },
+                "no": {
+                  "op": "constant",
+                  "value": "0"
+                }
+              }
+            }
+          }
+        },
+        "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx#Page%204%20%20-%20Investment!F504",
+        "unrounded": "0",
+        "value": "0.0000"
+      },
+      {
+        "id": "emiratisation",
+        "name": "Emiratisation",
+        "nameAr": "التوطين",
+        "expression": {
+          "op": "if",
+          "left": {
+            "op": "input",
+            "key": "emirati.cost"
+          },
+          "comparison": "gt",
+          "right": {
+            "op": "constant",
+            "value": "200000"
+          },
+          "yes": {
+            "op": "add",
+            "args": [
+              {
+                "op": "constant",
+                "value": "2"
+              },
+              {
+                "op": "min",
+                "args": [
+                  {
+                    "op": "constant",
+                    "value": "13"
+                  },
+                  {
+                    "op": "multiply",
+                    "args": [
+                      {
+                        "op": "if",
+                        "left": {
+                          "op": "constant",
+                          "value": "1000000"
+                        },
+                        "comparison": "eq",
+                        "right": {
+                          "op": "constant",
+                          "value": "0"
+                        },
+                        "yes": {
+                          "op": "constant",
+                          "value": "0"
+                        },
+                        "no": {
+                          "op": "divide",
+                          "args": [
+                            {
+                              "op": "input",
+                              "key": "emirati.cost"
+                            },
+                            {
+                              "op": "constant",
+                              "value": "1000000"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "op": "if",
+                        "left": {
+                          "op": "constant",
+                          "value": "19.8"
+                        },
+                        "comparison": "eq",
+                        "right": {
+                          "op": "constant",
+                          "value": "0"
+                        },
+                        "yes": {
+                          "op": "constant",
+                          "value": "0"
+                        },
+                        "no": {
+                          "op": "divide",
+                          "args": [
+                            {
+                              "op": "constant",
+                              "value": "13"
+                            },
+                            {
+                              "op": "constant",
+                              "value": "19.8"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "no": {
+            "op": "if",
+            "left": {
+              "op": "input",
+              "key": "emirati.cost"
+            },
+            "comparison": "gt",
+            "right": {
+              "op": "constant",
+              "value": "0"
+            },
+            "yes": {
+              "op": "constant",
+              "value": "2"
+            },
+            "no": {
+              "op": "constant",
+              "value": "0"
+            }
+          }
+        },
+        "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx#Page%205%20-Emiratization!H6",
+        "unrounded": "2.4727272727272727273",
+        "value": "2.4727"
+      },
+      {
+        "id": "expatriates",
+        "name": "Expatriate contribution",
+        "nameAr": "مساهمة المقيمين",
+        "expression": {
+          "op": "if",
+          "left": {
+            "op": "input",
+            "key": "expat.count"
+          },
+          "comparison": "lt",
+          "right": {
+            "op": "constant",
+            "value": "1"
+          },
+          "yes": {
+            "op": "constant",
+            "value": "0"
+          },
+          "no": {
+            "op": "if",
+            "left": {
+              "op": "input",
+              "key": "expat.count"
+            },
+            "comparison": "eq",
+            "right": {
+              "op": "constant",
+              "value": "1"
+            },
+            "yes": {
+              "op": "constant",
+              "value": "1"
+            },
+            "no": {
+              "op": "if",
+              "left": {
+                "op": "input",
+                "key": "expat.count"
+              },
+              "comparison": "lt",
+              "right": {
+                "op": "constant",
+                "value": "5"
+              },
+              "yes": {
+                "op": "multiply",
+                "args": [
+                  {
+                    "op": "input",
+                    "key": "expat.count"
+                  },
+                  {
+                    "op": "constant",
+                    "value": ".5"
+                  }
+                ]
+              },
+              "no": {
+                "op": "if",
+                "left": {
+                  "op": "input",
+                  "key": "expat.count"
+                },
+                "comparison": "eq",
+                "right": {
+                  "op": "constant",
+                  "value": "5"
+                },
+                "yes": {
+                  "op": "constant",
+                  "value": "3"
+                },
+                "no": {
+                  "op": "if",
+                  "left": {
+                    "op": "input",
+                    "key": "expat.count"
+                  },
+                  "comparison": "eq",
+                  "right": {
+                    "op": "constant",
+                    "value": "6"
+                  },
+                  "yes": {
+                    "op": "constant",
+                    "value": "4"
+                  },
+                  "no": {
+                    "op": "if",
+                    "left": {
+                      "op": "input",
+                      "key": "expat.count"
+                    },
+                    "comparison": "lte",
+                    "right": {
+                      "op": "constant",
+                      "value": "44"
+                    },
+                    "yes": {
+                      "op": "add",
+                      "args": [
+                        {
+                          "op": "multiply",
+                          "args": [
+                            {
+                              "op": "input",
+                              "key": "expat.count"
+                            },
+                            {
+                              "op": "if",
+                              "left": {
+                                "op": "constant",
+                                "value": "44"
+                              },
+                              "comparison": "eq",
+                              "right": {
+                                "op": "constant",
+                                "value": "0"
+                              },
+                              "yes": {
+                                "op": "constant",
+                                "value": "0"
+                              },
+                              "no": {
+                                "op": "divide",
+                                "args": [
+                                  {
+                                    "op": "constant",
+                                    "value": "2"
+                                  },
+                                  {
+                                    "op": "constant",
+                                    "value": "44"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "op": "constant",
+                          "value": "4"
+                        }
+                      ]
+                    },
+                    "no": {
+                      "op": "if",
+                      "left": {
+                        "op": "input",
+                        "key": "expat.count"
+                      },
+                      "comparison": "lte",
+                      "right": {
+                        "op": "constant",
+                        "value": "50"
+                      },
+                      "yes": {
+                        "op": "constant",
+                        "value": "6"
+                      },
+                      "no": {
+                        "op": "if",
+                        "left": {
+                          "op": "input",
+                          "key": "expat.count"
+                        },
+                        "comparison": "lte",
+                        "right": {
+                          "op": "constant",
+                          "value": "200"
+                        },
+                        "yes": {
+                          "op": "min",
+                          "args": [
+                            {
+                              "op": "add",
+                              "args": [
+                                {
+                                  "op": "multiply",
+                                  "args": [
+                                    {
+                                      "op": "input",
+                                      "key": "expat.count"
+                                    },
+                                    {
+                                      "op": "if",
+                                      "left": {
+                                        "op": "constant",
+                                        "value": "149"
+                                      },
+                                      "comparison": "eq",
+                                      "right": {
+                                        "op": "constant",
+                                        "value": "0"
+                                      },
+                                      "yes": {
+                                        "op": "constant",
+                                        "value": "0"
+                                      },
+                                      "no": {
+                                        "op": "divide",
+                                        "args": [
+                                          {
+                                            "op": "constant",
+                                            "value": "3"
+                                          },
+                                          {
+                                            "op": "constant",
+                                            "value": "149"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "op": "constant",
+                                  "value": "6"
+                                }
+                              ]
+                            },
+                            {
+                              "op": "constant",
+                              "value": "9"
+                            }
+                          ]
+                        },
+                        "no": {
+                          "op": "constant",
+                          "value": "10"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx#Page%206%20-%20Expatriates!F5",
+        "unrounded": "5.8181818181818181818",
+        "value": "5.8182"
+      },
+      {
+        "id": "bonus",
+        "name": "ICV bonus",
+        "nameAr": "مكافأة القيمة الوطنية",
+        "expression": {
+          "op": "min",
+          "args": [
+            {
+              "op": "constant",
+              "value": "5"
+            },
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "if",
+                  "left": {
+                    "op": "input",
+                    "key": "company.within_uae"
+                  },
+                  "comparison": "eq",
+                  "right": {
+                    "op": "constant",
+                    "value": "1"
+                  },
+                  "yes": {
+                    "op": "multiply",
+                    "args": [
+                      {
+                        "op": "if",
+                        "left": {
+                          "op": "input",
+                          "key": "revenue.total"
+                        },
+                        "comparison": "eq",
+                        "right": {
+                          "op": "constant",
+                          "value": "0"
+                        },
+                        "yes": {
+                          "op": "constant",
+                          "value": "0"
+                        },
+                        "no": {
+                          "op": "divide",
+                          "args": [
+                            {
+                              "op": "input",
+                              "key": "revenue.export"
+                            },
+                            {
+                              "op": "input",
+                              "key": "revenue.total"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "op": "constant",
+                        "value": "5"
+                      }
+                    ]
+                  },
+                  "no": {
+                    "op": "constant",
+                    "value": "0"
+                  }
+                },
+                {
+                  "op": "multiply",
+                  "args": [
+                    {
+                      "op": "if",
+                      "left": {
+                        "op": "constant",
+                        "value": "100"
+                      },
+                      "comparison": "eq",
+                      "right": {
+                        "op": "constant",
+                        "value": "0"
+                      },
+                      "yes": {
+                        "op": "constant",
+                        "value": "0"
+                      },
+                      "no": {
+                        "op": "divide",
+                        "args": [
+                          {
+                            "op": "input",
+                            "key": "emirati.count"
+                          },
+                          {
+                            "op": "constant",
+                            "value": "100"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "op": "constant",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "op": "max",
+                  "args": [
+                    {
+                      "op": "constant",
+                      "value": "0"
+                    },
+                    {
+                      "op": "multiply",
+                      "args": [
+                        {
+                          "op": "if",
+                          "left": {
+                            "op": "input",
+                            "key": "assets.previous_uae"
+                          },
+                          "comparison": "eq",
+                          "right": {
+                            "op": "constant",
+                            "value": "0"
+                          },
+                          "yes": {
+                            "op": "constant",
+                            "value": "0"
+                          },
+                          "no": {
+                            "op": "divide",
+                            "args": [
+                              {
+                                "op": "subtract",
+                                "args": [
+                                  {
+                                    "op": "input",
+                                    "key": "assets.uae"
+                                  },
+                                  {
+                                    "op": "input",
+                                    "key": "assets.previous_uae"
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "input",
+                                "key": "assets.previous_uae"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "op": "constant",
+                          "value": "5"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx#Page%201%20-%20ICV%20Summary!G35",
+        "unrounded": "1.3842941611234294161",
+        "value": "1.3843"
+      },
+      {
+        "id": "sustainability",
+        "name": "Technology and sustainability",
+        "nameAr": "التكنولوجيا والاستدامة",
+        "expression": {
+          "op": "add",
+          "args": [
+            {
+              "op": "multiply",
+              "args": [
+                {
+                  "op": "input",
+                  "key": "sustainability.policies"
+                },
+                {
+                  "op": "constant",
+                  "value": ".5"
+                }
+              ]
+            },
+            {
+              "op": "input",
+              "key": "sustainability.certification"
+            }
+          ]
+        },
+        "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx#Page%208%20-%20AT%20and%20Sustainability!Z42",
+        "unrounded": "1",
+        "value": "1.0000"
+      }
+    ]
+  },
+  "sources": [
+    [
+      "MoIAT September 2025 supplier guidelines",
+      "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-supplier-certification-guidelines-sep-2025-v1.ashx"
+    ],
+    [
+      "MoIAT September 2025 calculation workbook",
+      "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx"
+    ],
+    [
+      "MoIAT CB directory",
+      "https://www.moiat.gov.ae/en/open-data/national-icv"
+    ]
+  ],
+  "documents": [
+    {
+      "key": "trade_licence",
+      "file": "trade_licence.xlsx",
+      "pdf": "trade_licence.pdf",
+      "title": "Trade licence specimen"
+    },
+    {
+      "key": "afs",
+      "file": "afs.xlsx",
+      "pdf": "afs.pdf",
+      "title": "Financial statements — simulated audit presentation"
+    },
+    {
+      "key": "trial_balance",
+      "file": "trial_balance.xlsx",
+      "pdf": "trial_balance.pdf",
+      "title": "Trial balance and expense ledger"
+    },
+    {
+      "key": "procurement",
+      "file": "procurement.xlsx",
+      "pdf": "procurement.pdf",
+      "title": "Supplier expenditure and weighted ICV working paper"
+    },
+    {
+      "key": "supplier_certificates",
+      "file": "supplier_certificates.xlsx",
+      "pdf": "supplier_certificates.pdf",
+      "title": "Supplier ICV certificate register — specimens"
+    },
+    {
+      "key": "assets",
+      "file": "assets.xlsx",
+      "pdf": "assets.pdf",
+      "title": "Fixed asset register"
+    },
+    {
+      "key": "wps",
+      "file": "wps.xlsx",
+      "pdf": "wps.pdf",
+      "title": "WPS salary control and payment reconciliation"
+    },
+    {
+      "key": "payroll",
+      "file": "payroll.xlsx",
+      "pdf": "payroll.pdf",
+      "title": "Employee payroll and benefits"
+    },
+    {
+      "key": "revenue",
+      "file": "revenue.xlsx",
+      "pdf": "revenue.pdf",
+      "title": "Revenue ledger and sample invoice schedule"
+    },
+    {
+      "key": "exports",
+      "file": "exports.xlsx",
+      "pdf": "exports.pdf",
+      "title": "Export services evidence and origin applicability"
+    },
+    {
+      "key": "industrial_licence",
+      "file": "industrial_licence.xlsx",
+      "pdf": "industrial_licence.pdf",
+      "title": "Industrial licence applicability memo"
+    },
+    {
+      "key": "itti",
+      "file": "itti.xlsx",
+      "pdf": "itti.pdf",
+      "title": "ITTI applicability and assessment specimen"
+    },
+    {
+      "key": "sustainability",
+      "file": "sustainability.xlsx",
+      "pdf": "sustainability.pdf",
+      "title": "Sustainability policy and certification evidence"
+    },
+    {
+      "key": "training",
+      "file": "training.xlsx",
+      "pdf": "training.pdf",
+      "title": "Employee training expense schedule"
+    }
+  ]
+}

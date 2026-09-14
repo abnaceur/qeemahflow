@@ -1,0 +1,11 @@
+{
+  "startedAt": "2026-09-09T18:18:38Z",
+  "freshVolumes": true,
+  "existingProjectUntouched": true,
+  "passed": true,
+  "seconds": 30.18,
+  "seededCases": 1,
+  "webAndApiHealthy": true,
+  "migrationsAndSeedOnEmptyDatabase": true,
+  "scope": "Fresh-volume startup and authenticated seeded-case read; full browser/OCR suite runs against main local stack"
+}

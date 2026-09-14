@@ -1,0 +1,15 @@
+# Architecture
+
+Next.js / React renders the bilingual application and proxies same-origin `/api/v1` calls to NestJS. Zod schemas validate requests. The API resolves an active database membership on every request; cookies are HTTP-only and mutations validate their browser origin. Keycloak handles PKCE/OIDC, verified email and TOTP. An explicit demo flag enables synthetic personas separately from OIDC accounts.
+
+Prisma/PostgreSQL owns cases, immutable documents, imports, snapshots, calculations, sharing consent, queries, source resources, audit and outbox records. S3-compatible SeaweedFS stores AES-256-GCM-encrypted bytes with object-key additional authenticated data. Neither object keys nor plaintext source bytes are placed in notification emails.
+
+Uploads create durable jobs. Redis/BullMQ delivers work with database leases and retry/recovery state. ClamAV scans before parsing. The CPU Python worker parses PDF text, XLSX/CSV tables and Tesseract English/Arabic images in bounded disposable subprocesses. Safe PNG previews expose evidence coordinates. Optional offline Docling/Paddle/local vLLM adapters fail back to the CPU/manual path; they cannot mutate application state.
+
+Material extracted values require explicit approval. Current, clean source versions and approved imports feed deterministic Decimal.js validation and formula expressions. Rules are versioned resources. Activation requires official source/workbook hashes, passing reference fixtures, practitioner metadata and two independent administrative approvals. Eight official-template parity fixtures pass; practitioner approval is absent, so national rules remain draft. Scenario assumptions never change the current verified case.
+
+Company submission locks an immutable snapshot. A different reviewer approves it and a signatory records the declaration. The company grants an expiring case-scoped CB engagement; reviewer assignments narrow access further. Every download, comment and review checks active consent. Preliminary preparation is explicitly distinct from a submission-ready official-platform package. Only an externally issued file and recorded verification can create a certified record.
+
+Transactional audit events form an append-only SHA-256 chain. Database triggers protect audit, source identity, published resources and locked snapshots. Outbox consumers create idempotent notifications; read receipts are per member. User-requested email digests contain safe metadata and use local Mailpit by default. Expiry and authorised retention processing run independently of OCR. Retention removes source objects and sensitive derived data subject to legal holds, while preserving audit tombstones.
+
+POC constraints: single-host Compose, one application evidence key, Keycloak development/H2 mode, no high availability. Production requires dedicated migration/runtime database roles, TLS, encrypted host/database volumes, external immutable audit checkpoints, envelope-key rotation, private networking and reviewed retention rules. These are recorded deployment gates, not claims implemented by local Docker volumes.

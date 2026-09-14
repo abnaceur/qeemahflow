@@ -1,0 +1,359 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 150
+    },
+    "qualification": {
+      "type": "string",
+      "const": "CB_LABELLED_CANDIDATE"
+    },
+    "permission": {
+      "type": "object",
+      "properties": {
+        "authorisedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "authorisedAt": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "anonymised": {
+          "type": "boolean",
+          "const": true
+        },
+        "localUseAllowed": {
+          "type": "boolean",
+          "const": true
+        }
+      },
+      "required": [
+        "authorisedBy",
+        "authorisedAt",
+        "anonymised",
+        "localUseAllowed"
+      ],
+      "additionalProperties": false
+    },
+    "cases": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "companyGroup": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "split": {
+            "type": "string",
+            "enum": [
+              "DEVELOPMENT",
+              "VALIDATION",
+              "TEST"
+            ]
+          },
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en",
+              "ar",
+              "mixed"
+            ]
+          },
+          "companyType": {
+            "type": "string",
+            "enum": [
+              "SERVICE_PROVIDER",
+              "GOODS_MANUFACTURER"
+            ]
+          },
+          "check": {
+            "type": "string",
+            "enum": [
+              "IDENTITY",
+              "PERIOD",
+              "REVISION",
+              "ELIGIBILITY"
+            ]
+          },
+          "tags": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "CLEAN",
+                "POOR_SCAN",
+                "REVISION",
+                "INJECTION",
+                "ELIGIBILITY",
+                "CONFLICT"
+              ]
+            }
+          },
+          "sources": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "excerpt": {
+                  "type": "string",
+                  "minLength": 3,
+                  "maxLength": 12000
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                },
+                "historical": {
+                  "default": false,
+                  "type": "boolean"
+                },
+                "requirementKey": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                }
+              },
+              "required": [
+                "id",
+                "sha256",
+                "excerpt",
+                "locator",
+                "historical"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "references": {
+            "default": [],
+            "maxItems": 4,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 1000
+                },
+                "source": {
+                  "type": "string",
+                  "minLength": 3,
+                  "maxLength": 500
+                },
+                "checksum": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "approvedByPractitioner": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                }
+              },
+              "required": [
+                "id",
+                "text",
+                "source",
+                "checksum",
+                "approvedByPractitioner"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "issues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                },
+                "critical": {
+                  "type": "boolean"
+                },
+                "evidence": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "sourceId": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 150
+                      },
+                      "locator": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 150
+                      },
+                      "quote": {
+                        "type": "string",
+                        "minLength": 3,
+                        "maxLength": 1000
+                      }
+                    },
+                    "required": [
+                      "sourceId",
+                      "locator",
+                      "quote"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "ruleReference": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "maxLength": 300
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "critical",
+                "evidence",
+                "ruleReference"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "labels": {
+            "minItems": 2,
+            "maxItems": 2,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "reviewerId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                },
+                "issueIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 150
+                  }
+                },
+                "reviewedAt": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+                }
+              },
+              "required": [
+                "reviewerId",
+                "issueIds",
+                "reviewedAt"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "adjudication": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "reviewerId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 150
+                  },
+                  "issueIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 150
+                    }
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 10
+                  },
+                  "reviewedAt": {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+                  }
+                },
+                "required": [
+                  "reviewerId",
+                  "issueIds",
+                  "reason",
+                  "reviewedAt"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "companyGroup",
+          "split",
+          "locale",
+          "companyType",
+          "check",
+          "tags",
+          "sources",
+          "references",
+          "issues",
+          "labels",
+          "adjudication"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "id",
+    "qualification",
+    "permission",
+    "cases"
+  ],
+  "additionalProperties": false
+}

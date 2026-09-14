@@ -1,0 +1,47 @@
+{
+  "verifiedAt": "2026-09-10T09:57:10.164Z",
+  "media": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio"
+      }
+    ],
+    "format": {
+      "duration": "310.080000",
+      "size": "12435618"
+    }
+  },
+  "sha256": "c2f2b89ea5ad1c5f80f6a5d74c90515a19ebb3ac36f7a85020aa6f3e79a75c6c",
+  "scenes": 13,
+  "voice": "en-GB-SoniaNeural — synthetic British female",
+  "decodePass": true,
+  "narrationUncutAndNonOverlapping": true,
+  "caseId": "bd295000-527a-42e5-8867-08d02193b744",
+  "licenceMatchesEvidence": true,
+  "sampleCertificateDownloadPDF": true,
+  "officialCalculationCount": 0,
+  "officialCertificateCount": 0,
+  "officialCaseStatus": "CB_REVIEW",
+  "workbookParity": {
+    "workbookSha256": "7eac85d3f342e952ba595ddc3efee73a560d35dfa24b244a96ecb7f726feda90",
+    "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx",
+    "sourceCell": "Page 1 - ICV Summary!G41",
+    "workbookScore": "45.6200",
+    "applicationScore": "45.6200",
+    "matches": true,
+    "reviewStatus": "AUTOMATED_PARITY_ONLY — practitioner review pending",
+    "engine": "LibreOffice 24.2.7.2 420(Build:2)"
+  },
+  "failedPreparationChecks": [
+    "rules.practitioner",
+    "nafis.partners"
+  ]
+}

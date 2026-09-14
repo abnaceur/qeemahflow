@@ -1,0 +1,20 @@
+field,value
+afs.entity_name,Al Noor Technical Services LLC
+afs.licence_number,DEMO-AD-2025-001
+afs.period_start,2025-01-01
+afs.period_end,2025-12-31
+afs.currency,AED
+afs.revenue,18450000.00
+revenue.total,18450000.00
+afs.total_cost,12780000.00
+ledger.total_cost,12780000.00
+afs.net_profit,5670000.00
+afs.employee_cost,4980000.00
+payroll.wps_total,4980000.00
+afs.local_procurement,3260000.00
+procurement.local_total,3260000.00
+afs.foreign_procurement,2190000.00
+afs.fixed_assets,1460000.00
+assets.total,1460000.00
+afs.exports,0.00
+evidence.note,Fictional POC financial evidence prepared for local end-to-end demonstration only; not an audited statement or ICV certificate.

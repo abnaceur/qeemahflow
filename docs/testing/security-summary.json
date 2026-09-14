@@ -1,0 +1,89 @@
+{
+  "reviewedAt": "2026-09-09T18:22:40.434010+00:00",
+  "scope": "Local Compose topology only; see security-review.md for applicability decisions",
+  "reports": [
+    {
+      "report": "container-api-alpine.json",
+      "artifact": "qeemahflow-api",
+      "rawHighCritical": 0
+    },
+    {
+      "report": "container-web-alpine.json",
+      "artifact": "qeemahflow-web",
+      "rawHighCritical": 0
+    },
+    {
+      "report": "container-worker-alpine.json",
+      "artifact": "qeemahflow-ai-worker",
+      "rawHighCritical": 0
+    },
+    {
+      "report": "container-postgres-rootfs.json",
+      "artifact": ".cache/pg-rootfs",
+      "rawHighCritical": 0
+    },
+    {
+      "report": "container-redis.json",
+      "artifact": "redis:7.4-alpine",
+      "rawHighCritical": 0
+    },
+    {
+      "report": "container-clamav.json",
+      "artifact": "clamav/clamav:1.4",
+      "rawHighCritical": 0
+    },
+    {
+      "report": "container-mailpit-current.json",
+      "artifact": "axllent/mailpit:v1.31.1",
+      "rawHighCritical": 0
+    },
+    {
+      "report": "container-objectstore.json",
+      "artifact": "chrislusf/seaweedfs:4.46",
+      "rawHighCritical": 1
+    },
+    {
+      "report": "container-keycloak-current.json",
+      "artifact": "quay.io/keycloak/keycloak:26.7.3",
+      "rawHighCritical": 3
+    }
+  ],
+  "images": [
+    {
+      "service": "ai-worker",
+      "image": "qeemahflow-ai-worker"
+    },
+    {
+      "service": "api",
+      "image": "qeemahflow-api"
+    },
+    {
+      "service": "clamav",
+      "image": "clamav/clamav:1.4"
+    },
+    {
+      "service": "keycloak",
+      "image": "quay.io/keycloak/keycloak:26.7.3"
+    },
+    {
+      "service": "mailpit",
+      "image": "axllent/mailpit:v1.31.1"
+    },
+    {
+      "service": "objectstore",
+      "image": "chrislusf/seaweedfs:4.46"
+    },
+    {
+      "service": "postgres",
+      "image": "qeemahflow-postgres"
+    },
+    {
+      "service": "redis",
+      "image": "redis:7.4-alpine"
+    },
+    {
+      "service": "web",
+      "image": "qeemahflow-web"
+    }
+  ]
+}

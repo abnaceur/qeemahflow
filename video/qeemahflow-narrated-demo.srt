@@ -1,0 +1,51 @@
+1
+00:00:00,197 --> 00:00:11,197
+QeemahFlow local POC — fictional data only. From evidence collection to official certification handoff.
+
+2
+00:00:11,512 --> 00:00:22,512
+Role-scoped company workspace: Amal Hassan, company owner.
+
+3
+00:00:23,651 --> 00:00:34,651
+A legal entity and reporting-period case establish the preparation scope.
+
+4
+00:00:35,731 --> 00:00:49,731
+Fictional AED financial evidence is uploaded, versioned, scanned and parsed locally.
+
+5
+00:00:50,680 --> 00:01:02,680
+A reviewer approves extracted values against the source document.
+
+6
+00:01:03,599 --> 00:01:17,599
+Validation checks evidence completeness, identity and reporting period, and reconciliation.
+
+7
+00:01:17,612 --> 00:01:49,612
+MoIAT-published ICV formula framework — displayed for source awareness; this POC keeps scoring review-gated.
+
+8
+00:01:52,970 --> 00:02:04,970
+An immutable preparation snapshot separates creation, independent review and company sign-off.
+
+9
+00:02:06,675 --> 00:02:18,675
+Explicit, expiring consent gives the selected certifying body preliminary case access.
+
+10
+00:02:19,856 --> 00:02:31,856
+The CB raises an evidence-anchored query; the company responds in the same auditable case record.
+
+11
+00:02:32,601 --> 00:02:53,601
+Official certification is external: MoIAT service path → select audit firm → submit information → field audit → receive ICV certificate.
+
+12
+00:02:54,516 --> 00:03:10,516
+QeemahFlow records an externally issued certificate and its verification status; it never creates or claims one.
+
+13
+00:03:10,532 --> 00:03:25,532
+Preparation complete. Official scoring and certificate issuance remain with authorised practitioners and MoIAT.

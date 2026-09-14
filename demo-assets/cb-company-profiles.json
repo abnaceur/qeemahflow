@@ -1,0 +1,132 @@
+{
+  "source": "https://moiat.gov.ae/en/open-data/national-icv",
+  "retrievedAt": "2026-09-09",
+  "profiles": {
+    "Abstract Accounting and Auditing": {
+      "contact": "Demo contact 01",
+      "designation": "Managing Partner & ICV Director",
+      "phones": []
+    },
+    "AL SHARID AUDITORS AND ADVISORS L.L.C": {
+      "contact": "Demo contact 02",
+      "designation": "Partner",
+      "phones": []
+    },
+    "ARC Associates": {
+      "contact": "Demo contact 03",
+      "designation": "Chief Executive Officer",
+      "phones": []
+    },
+    "Ardent Advisory and Accounting LLC": {
+      "contact": "Demo contact 04",
+      "designation": "Partner and Risk Adviser",
+      "phones": []
+    },
+    "Assist Plus for accounting and auditing services": {
+      "contact": "Demo contact 05",
+      "designation": "Managing Partner",
+      "phones": []
+    },
+    "BRIGHT MANSION SHAAB ADVISORY AND CHARTERED ACCOUNTANTS": {
+      "contact": "Demo contact 06",
+      "designation": "Director",
+      "phones": []
+    },
+    "Crowe": {
+      "contact": "Demo contact 07",
+      "designation": "Director",
+      "phones": []
+    },
+    "Deloitte & Touche (Middle East)": {
+      "contact": "Demo contact 08",
+      "designation": "Partner",
+      "phones": []
+    },
+    "Ernst & Young": {
+      "contact": "Demo contact 09",
+      "designation": "Senior Manager",
+      "phones": []
+    },
+    "Evas International Chartered Accountants": {
+      "contact": "Demo contact 10",
+      "designation": "Managing Partner",
+      "phones": []
+    },
+    "Focus Chartered Accountants": {
+      "contact": "Demo contact 11",
+      "designation": "General Director",
+      "phones": []
+    },
+    "FORVIS MAZARS CHARTERED ACCOUNTANTS": {
+      "contact": "Demo contact 12",
+      "designation": "Coordinator",
+      "phones": []
+    },
+    "Grant Thornton Auditing and Accounting": {
+      "contact": "Demo contact 13",
+      "designation": "Partner, Head of the Abu Dhabi Office",
+      "phones": []
+    },
+    "Demo contact 14 Accounts Audit": {
+      "contact": "Demo contact 14",
+      "designation": "Chief Executive Officer",
+      "phones": []
+    },
+    "HLB Hammt Chartered Accountants": {
+      "contact": "Demo contact 15",
+      "designation": "Founder and CEO",
+      "phones": []
+    },
+    "KPMG Lower Gulf Limited": {
+      "contact": "Demo contact 16",
+      "designation": "Director",
+      "phones": []
+    },
+    "Kreston Menon Chartered Accountants": {
+      "contact": "Demo contact 17",
+      "designation": "Director of Human Resources and Administration",
+      "phones": []
+    },
+    "Management Consulting Firm": {
+      "contact": "Demo contact 18",
+      "designation": "Founder and Managing Partner",
+      "phones": []
+    },
+    "MBC AUDITING & ACCOUNTING": {
+      "contact": "Demo contact 19",
+      "designation": "Partner - Audit & ICV certification",
+      "phones": []
+    },
+    "Moore MKM Chartered Accountants": {
+      "contact": "Demo contact 20",
+      "designation": "Director - Assurance, AUP, Financial Accounting & Advisory",
+      "phones": []
+    },
+    "PKF - United Arab Emirates": {
+      "contact": "Demo contact 21",
+      "designation": "Partner",
+      "phones": []
+    },
+    "PRICE WATERHOUSE COOPERS": {
+      "contact": "Demo contact 22",
+      "designation": "Audit Director",
+      "phones": []
+    },
+    "Protiviti": {
+      "contact": "Demo contact 23",
+      "designation": "Partner & Managing Director",
+      "phones": []
+    },
+    "Talal Abu-Ghazaleh & Co. International": {
+      "contact": "Demo contact 24",
+      "designation": "Executive Director",
+      "phones": []
+    },
+    "Zayed Chartered Accountant": {
+      "contact": "Demo contact 25",
+      "designation": "Chairman",
+      "phones": []
+    }
+  },
+  "note": "Contact names are fictional. Phone numbers are omitted from this demo."
+}

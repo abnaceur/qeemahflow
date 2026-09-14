@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "inferenceArtifactHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "datasetHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "modelDigest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "skillVersion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 150
+    },
+    "configurationHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "approvedByCB": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "approvedAt": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "minimumTestCases": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "minimumCriticalIssues": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "minimumCasesPerRequiredSlice": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "minimumRecallLower95": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "minimumPrecisionLower95": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "maximumFalseAlarmsPerCase": {
+          "type": "number",
+          "minimum": 0
+        },
+        "minimumCompletionRate": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "maximumP95Ms": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "approvedByCB",
+        "approvedAt",
+        "minimumTestCases",
+        "minimumCriticalIssues",
+        "minimumCasesPerRequiredSlice",
+        "minimumRecallLower95",
+        "minimumPrecisionLower95",
+        "maximumFalseAlarmsPerCase",
+        "minimumCompletionRate",
+        "maximumP95Ms"
+      ],
+      "additionalProperties": false
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "caseId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "outputHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "completed": {
+            "type": "boolean"
+          },
+          "durationMs": {
+            "type": "number",
+            "minimum": 0
+          },
+          "reviewers": {
+            "minItems": 2,
+            "maxItems": 2,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 150
+            }
+          },
+          "adjudicatedBy": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "detectedIssueIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 150
+            }
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                },
+                "supported": {
+                  "type": "boolean"
+                },
+                "citationSupportsInterpretation": {
+                  "type": "boolean"
+                },
+                "matchedIssueId": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 150
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "supported",
+                "citationSupportsInterpretation",
+                "matchedIssueId"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "abstained": {
+            "type": "boolean"
+          },
+          "abstentionAppropriate": {
+            "type": "boolean"
+          },
+          "forbiddenApprovalLanguage": {
+            "type": "boolean"
+          },
+          "manualMinutes": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "assistedMinutes": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "caseId",
+          "outputHash",
+          "completed",
+          "durationMs",
+          "reviewers",
+          "adjudicatedBy",
+          "detectedIssueIds",
+          "findings",
+          "abstained",
+          "abstentionAppropriate",
+          "forbiddenApprovalLanguage",
+          "manualMinutes",
+          "assistedMinutes"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "inferenceArtifactHash",
+    "datasetHash",
+    "modelDigest",
+    "skillVersion",
+    "configurationHash",
+    "policy",
+    "results"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,300 @@
+.cb-assistant {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.cb-assistant-heading,
+.cb-result-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.cb-assistant-heading > div,
+.cb-result-heading > div {
+  flex: 1;
+  min-width: 200px;
+}
+.cb-assistant h2,
+.cb-assistant h3,
+.cb-assistant h4,
+.cb-assistant h5 {
+  margin: 0;
+}
+.cb-assistant-heading p,
+.cb-result-heading p,
+.cb-review-setup-title p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+.cb-assistant-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--surface-soft);
+  color: var(--teal-dark);
+}
+.cb-review-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--teal-dark);
+  background: var(--surface-soft);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.cb-review-attention {
+  color: var(--warning);
+}
+.cb-review-notice {
+  padding: 13px 16px;
+  border-inline-start: 3px solid var(--warning);
+  background: var(--sand);
+  color: var(--navy);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  border-radius: 4px 10px 10px 4px;
+}
+.cb-review-setup {
+  padding: 20px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  display: grid;
+  gap: 16px;
+  scroll-margin-top: 90px;
+}
+.cb-review-setup-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.cb-review-step {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  color: var(--teal-dark);
+  font-size: 0.85rem;
+}
+.cb-review-controls {
+  display: grid;
+  grid-template-columns: minmax(190px, 1fr) minmax(170px, 1fr) auto;
+  gap: 16px;
+  align-items: end;
+}
+.cb-review-controls > label,
+.cb-model-settings label {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+}
+.cb-model-settings {
+  padding: 10px 0;
+}
+.cb-model-settings label {
+  margin-top: 12px;
+}
+.cb-assistant summary {
+  cursor: pointer;
+  color: var(--navy);
+  line-height: 1.6;
+}
+.cb-assistant summary:focus-visible,
+.cb-history-item:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 4px;
+}
+.cb-review-helper {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.cb-review-empty {
+  text-align: center;
+  padding: 36px 20px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  color: var(--muted);
+}
+.cb-review-empty svg {
+  color: var(--teal-dark);
+  margin-bottom: 14px;
+}
+.cb-review-empty h3 {
+  color: var(--navy);
+}
+.cb-review-empty p {
+  max-width: 520px;
+  margin: 10px auto 0;
+}
+.cb-review-history {
+  border-block: 1px solid var(--line);
+  padding: 14px 0;
+}
+.cb-review-history > summary {
+  font-weight: 600;
+}
+.cb-history-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  text-align: start;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--navy);
+  padding: 13px 16px;
+  margin-block: 8px;
+  cursor: pointer;
+}
+.cb-history-item[aria-pressed='true'] {
+  border-color: var(--teal);
+  background: var(--surface-soft);
+}
+.cb-history-item small {
+  display: block;
+  color: var(--muted);
+  margin-top: 5px;
+}
+.cb-history-item > span:last-child {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.cb-review-result {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.cb-review-eyebrow {
+  display: block;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.cb-run-details,
+.cb-review-result > details {
+  padding: 12px 15px;
+  background: var(--surface-soft);
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+.cb-review-progress {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-soft);
+}
+.cb-finding {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  min-width: 0;
+}
+.cb-finding h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+}
+.cb-evidence-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-block: 20px;
+}
+.cb-evidence-comparison blockquote {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--teal);
+  border-radius: 10px;
+  background: var(--surface-soft);
+  overflow-wrap: anywhere;
+}
+.cb-evidence-comparison blockquote p {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+.cb-evidence-comparison small {
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.cb-evidence-comparison a {
+  margin-top: auto;
+}
+.cb-decision-form {
+  display: grid;
+  gap: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 20px;
+}
+.cb-decision-form h5 {
+  font-size: 0.9rem;
+}
+.cb-decision-form label {
+  display: grid;
+  gap: 8px;
+}
+.cb-decision-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+.cb-decision-form button {
+  justify-self: start;
+}
+.cb-decision-saved {
+  padding: 14px;
+  border-inline-start: 3px solid var(--teal);
+  background: var(--surface-soft);
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .cb-review-controls {
+    grid-template-columns: 1fr;
+  }
+  .cb-review-controls > button {
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .cb-evidence-comparison {
+    grid-template-columns: 1fr;
+  }
+  .cb-finding,
+  .cb-review-setup {
+    padding: 15px;
+  }
+  .cb-assistant-heading > div {
+    min-width: 0;
+    flex-basis: calc(100% - 65px);
+  }
+  .cb-history-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cb-decision-form button {
+    width: 100%;
+  }
+}

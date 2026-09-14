@@ -1,0 +1,21 @@
+# Optional local-only CB assistant. No cloud inference or document upload.
+services:
+  model-server:
+    image: ollama/ollama:0.34.0
+    environment:
+      OLLAMA_NO_CLOUD: '1'
+      OLLAMA_NUM_PARALLEL: '1'
+      OLLAMA_MAX_LOADED_MODELS: '1'
+      OLLAMA_CONTEXT_LENGTH: '8192'
+      OLLAMA_KEEP_ALIVE: '2m'
+    volumes: ['cb-models:/root/.ollama']
+    ports: ['127.0.0.1:11439:11434']
+    cpus: 4
+    mem_limit: 10g
+    security_opt: ['no-new-privileges:true']
+  api:
+    environment:
+      CB_AI_ENABLED: 'true'
+      CB_AI_URL: http://model-server:11434
+volumes:
+  cb-models:

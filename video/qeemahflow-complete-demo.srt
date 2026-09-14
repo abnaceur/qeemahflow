@@ -1,0 +1,51 @@
+1
+00:00:00,377 --> 00:00:16,229
+End-to-end ICV demo · Fictional company and evidence · British male synthetic narration
+
+2
+00:00:16,529 --> 00:00:30,869
+Company owner workspace · Dark theme · Role-scoped access
+
+3
+00:00:31,941 --> 00:00:48,033
+Al Noor Technical Services · FY2025 · AED 18.45m revenue · 43 employees
+
+4
+00:00:48,951 --> 00:01:13,539
+14 evidence types · Financial statements, procurement, payroll, assets, revenue and supporting records
+
+5
+00:01:18,397 --> 00:01:35,397
+Human review · Approve extracted values against their source schedules
+
+6
+00:01:36,312 --> 00:01:55,312
+Validation · Identity, period, evidence completeness and financial reconciliation
+
+7
+00:01:56,227 --> 00:02:30,079
+Workbook-based demo estimate: 45.6200% · Component breakdown and source cells
+
+8
+00:02:33,633 --> 00:02:51,633
+Lock preparation snapshot · Independent reviewer approval · Authorised company sign-off
+
+9
+00:02:53,329 --> 00:03:16,329
+Published MoIAT CB directory · Verify contacts · Fictional demo engagement kept separate
+
+10
+00:03:18,080 --> 00:03:40,080
+CB review · Payroll query · Company response · CB resolution
+
+11
+00:03:41,081 --> 00:04:02,081
+CB submits simulated assessment · Result returned: 45.6200% · No external request sent
+
+12
+00:04:02,981 --> 00:04:22,981
+CB uploads sample certificate · Malware scan · Company downloads final demonstration record
+
+13
+00:04:22,995 --> 00:04:41,031
+Demo complete · Evidence → review → validation → estimate → CB assessment → sample certificate

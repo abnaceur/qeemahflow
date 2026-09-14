@@ -1,0 +1,29 @@
+{
+  "at": "2026-09-09T17:50:31.136Z",
+  "environment": {
+    "os": "linux",
+    "cpu": "Intel(R) Core(TM) i9-10885H CPU @ 2.40GHz",
+    "logicalCpus": 16,
+    "ramGiB": 62
+  },
+  "concurrency": 1,
+  "localOnly": true,
+  "results": [
+    {
+      "path": "/auth/me",
+      "samples": 20,
+      "p95Ms": 14.17
+    },
+    {
+      "path": "/icv-cases",
+      "samples": 20,
+      "p95Ms": 128.18
+    },
+    {
+      "path": "/notifications",
+      "samples": 20,
+      "p95Ms": 14.69
+    }
+  ],
+  "passed": true
+}

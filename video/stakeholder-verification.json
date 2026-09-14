@@ -1,0 +1,44 @@
+{
+  "verifiedAt": "2026-09-11T08:43:33.692Z",
+  "file": "video/qeemahflow-stakeholder-presentation.mp4",
+  "seconds": 361.721333,
+  "bytes": 24503938,
+  "resolution": "1920x1080",
+  "videoCodec": "H.264",
+  "audioCodec": "AAC",
+  "chapters": 13,
+  "scenes": 15,
+  "voice": "en-US-AvaNeural — American female synthetic narration",
+  "sha256": "4200db0093f9ca2fc80a30e7ba18084a63ba542847b586e8d15821371beb5272",
+  "fullDecodePassed": true,
+  "narrationUncut": true,
+  "caseId": "b6ccdb6b-5751-412a-aa37-ebbd472ee857",
+  "caseStatus": "CB_REVIEW",
+  "aiReview": {
+    "id": "f8e42cea-b472-4851-8725-c742f5eb83a8",
+    "status": "COMPLETED",
+    "execution": "MODEL",
+    "model": "qwen3.5:4b",
+    "modelDigest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+    "durationMs": 72757,
+    "assessment": "NO_ISSUE_FOUND_IN_EXCERPTS",
+    "findings": 0
+  },
+  "workbookParity": {
+    "workbookSha256": "7eac85d3f342e952ba595ddc3efee73a560d35dfa24b244a96ecb7f726feda90",
+    "source": "https://moiat.gov.ae/-/media/site/moiat/programs/icv-formula/icv-template-sep-2025-v1.ashx",
+    "sourceCell": "Page 1 - ICV Summary!G41",
+    "workbookScore": "45.6200",
+    "applicationScore": "45.6200",
+    "matches": true,
+    "reviewStatus": "AUTOMATED_PARITY_ONLY — practitioner review pending",
+    "engine": "LibreOffice 24.2.7.2 420(Build:2)"
+  },
+  "companyDownloadedExactCertificateBytes": true,
+  "certificateWatermarked": true,
+  "officialCertificateCount": 0,
+  "failedPreparationChecks": [
+    "rules.practitioner",
+    "nafis.partners"
+  ]
+}

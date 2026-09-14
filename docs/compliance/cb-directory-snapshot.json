@@ -1,0 +1,143 @@
+{
+  "name": "MoIAT certifying-body directory, 9 September 2026",
+  "source": "https://moiat.gov.ae/en/open-data/national-icv",
+  "retrievedAt": "2026-09-09",
+  "reviewState": "PENDING_INDEPENDENT_REVIEW",
+  "pages": [
+    {
+      "file": "icv-directory.html",
+      "sha256": "e1bf29d20f6b3395126c86ffe86aa4313d6992dd3936836a58593713565e2fc7"
+    },
+    {
+      "file": "icv-directory-2.html",
+      "sha256": "ee65fa50f88e364674752416a95ef7ab07f9fc6211503c96b87d8c6f81c18b6e"
+    }
+  ],
+  "bodies": [
+    {
+      "name": "Abstract Accounting and Auditing",
+      "status": "AUTHORISED",
+      "email": "directory-01@example.invalid"
+    },
+    {
+      "name": "AL SHARID AUDITORS AND ADVISORS L.L.C",
+      "status": "AUTHORISED",
+      "email": "directory-02@example.invalid"
+    },
+    {
+      "name": "ARC Associates",
+      "status": "AUTHORISED",
+      "email": "directory-03@example.invalid"
+    },
+    {
+      "name": "Ardent Advisory and Accounting LLC",
+      "status": "AUTHORISED",
+      "email": "directory-04@example.invalid"
+    },
+    {
+      "name": "Assist Plus for accounting and auditing services",
+      "status": "AUTHORISED",
+      "email": "directory-05@example.invalid"
+    },
+    {
+      "name": "BRIGHT MANSION SHAAB ADVISORY AND CHARTERED ACCOUNTANTS",
+      "status": "AUTHORISED",
+      "email": "directory-06@example.invalid"
+    },
+    {
+      "name": "Crowe",
+      "status": "AUTHORISED",
+      "email": "directory-07@example.invalid"
+    },
+    {
+      "name": "Deloitte & Touche (Middle East)",
+      "status": "AUTHORISED",
+      "email": "directory-08@example.invalid"
+    },
+    {
+      "name": "Ernst & Young",
+      "status": "AUTHORISED",
+      "email": "directory-09@example.invalid"
+    },
+    {
+      "name": "Evas International Chartered Accountants",
+      "status": "AUTHORISED",
+      "email": "directory-10@example.invalid"
+    },
+    {
+      "name": "Focus Chartered Accountants",
+      "status": "AUTHORISED",
+      "email": "directory-11@example.invalid"
+    },
+    {
+      "name": "FORVIS MAZARS CHARTERED ACCOUNTANTS",
+      "status": "AUTHORISED",
+      "email": "directory-12@example.invalid"
+    },
+    {
+      "name": "Grant Thornton Auditing and Accounting",
+      "status": "AUTHORISED",
+      "email": "directory-13@example.invalid"
+    },
+    {
+      "name": "Demo contact 14 Accounts Audit",
+      "status": "AUTHORISED",
+      "email": "directory-14@example.invalid"
+    },
+    {
+      "name": "HLB Hammt Chartered Accountants",
+      "status": "AUTHORISED",
+      "email": "directory-15@example.invalid"
+    },
+    {
+      "name": "KPMG Lower Gulf Limited",
+      "status": "AUTHORISED",
+      "email": "directory-16@example.invalid"
+    },
+    {
+      "name": "Kreston Menon Chartered Accountants",
+      "status": "AUTHORISED",
+      "email": "directory-17@example.invalid"
+    },
+    {
+      "name": "Management Consulting Firm",
+      "status": "AUTHORISED",
+      "email": "directory-18@example.invalid"
+    },
+    {
+      "name": "MBC AUDITING & ACCOUNTING",
+      "status": "AUTHORISED",
+      "email": "directory-19@example.invalid"
+    },
+    {
+      "name": "Moore MKM Chartered Accountants",
+      "status": "AUTHORISED",
+      "email": "directory-20@example.invalid"
+    },
+    {
+      "name": "PKF - United Arab Emirates",
+      "status": "AUTHORISED",
+      "email": "directory-21@example.invalid"
+    },
+    {
+      "name": "PRICE WATERHOUSE COOPERS",
+      "status": "AUTHORISED",
+      "email": "directory-22@example.invalid"
+    },
+    {
+      "name": "Protiviti",
+      "status": "AUTHORISED",
+      "email": "directory-23@example.invalid"
+    },
+    {
+      "name": "Talal Abu-Ghazaleh & Co. International",
+      "status": "AUTHORISED",
+      "email": "directory-24@example.invalid"
+    },
+    {
+      "name": "Zayed Chartered Accountant",
+      "status": "AUTHORISED",
+      "email": "directory-25@example.invalid"
+    }
+  ]
+}

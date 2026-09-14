@@ -1,0 +1,3618 @@
+{
+  "generatedAt": "2026-09-09T17:49:21.798981+00:00",
+  "scope": "pnpm lockfile; optional platform packages included; licence data from available local manifests",
+  "packages": [
+    {
+      "package": "@aws-sdk/checksums",
+      "version": "3.1000.29",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/client-s3",
+      "version": "3.1128.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/core",
+      "version": "3.977.9",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/credential-provider-env",
+      "version": "3.972.70",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/credential-provider-http",
+      "version": "3.972.72",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/credential-provider-ini",
+      "version": "3.973.15",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/credential-provider-login",
+      "version": "3.972.77",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/credential-provider-node",
+      "version": "3.972.82",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/credential-provider-process",
+      "version": "3.972.70",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/credential-provider-sso",
+      "version": "3.973.14",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/credential-provider-web-identity",
+      "version": "3.972.76",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/middleware-sdk-s3",
+      "version": "3.972.75",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/nested-clients",
+      "version": "3.997.44",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/signature-v4-multi-region",
+      "version": "3.996.46",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/token-providers",
+      "version": "3.1116.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/types",
+      "version": "3.974.5",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws-sdk/xml-builder",
+      "version": "3.972.40",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@aws/lambda-invoke-store",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@axe-core/playwright",
+      "version": "4.13.0",
+      "license": "MPL-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@borewit/text-codec",
+      "version": "0.2.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@emnapi/runtime",
+      "version": "1.11.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/aix-ppc64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/android-arm64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/android-arm",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/android-x64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/darwin-arm64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/darwin-x64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/freebsd-arm64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/freebsd-x64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-arm64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-arm",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-ia32",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-loong64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-mips64el",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-ppc64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-riscv64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-s390x",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/linux-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@esbuild/netbsd-arm64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/netbsd-x64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/openbsd-arm64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/openbsd-x64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/openharmony-arm64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/sunos-x64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/win32-arm64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/win32-ia32",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@eslint-community/eslint-utils",
+      "version": "4.10.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@eslint-community/regexpp",
+      "version": "4.12.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@eslint/config-array",
+      "version": "0.21.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@eslint/config-helpers",
+      "version": "0.4.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@eslint/core",
+      "version": "0.17.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@eslint/eslintrc",
+      "version": "3.3.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@eslint/js",
+      "version": "9.39.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@eslint/object-schema",
+      "version": "2.1.7",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@eslint/plugin-kit",
+      "version": "0.4.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@fast-csv/format",
+      "version": "4.3.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@fast-csv/parse",
+      "version": "4.3.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@fontsource/inter",
+      "version": "5.3.0",
+      "license": "OFL-1.1",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@fontsource/noto-sans-arabic",
+      "version": "5.3.0",
+      "license": "OFL-1.1",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@humanfs/core",
+      "version": "0.19.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@humanfs/node",
+      "version": "0.16.8",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@humanfs/types",
+      "version": "0.15.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@humanwhocodes/module-importer",
+      "version": "1.0.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@humanwhocodes/retry",
+      "version": "0.4.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@img/colour",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@img/sharp-darwin-arm64",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-darwin-x64",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-freebsd-wasm32",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-darwin-arm64",
+      "version": "1.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-darwin-x64",
+      "version": "1.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-linux-arm64",
+      "version": "1.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-linux-arm",
+      "version": "1.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-linux-ppc64",
+      "version": "1.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-linux-riscv64",
+      "version": "1.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-linux-s390x",
+      "version": "1.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-linux-x64",
+      "version": "1.3.3",
+      "license": "LGPL-3.0-or-later",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@img/sharp-libvips-linuxmusl-arm64",
+      "version": "1.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-libvips-linuxmusl-x64",
+      "version": "1.3.3",
+      "license": "LGPL-3.0-or-later",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@img/sharp-linux-arm64",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-linux-arm",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-linux-ppc64",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-linux-riscv64",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-linux-s390x",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-linux-x64",
+      "version": "0.35.4",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@img/sharp-linuxmusl-arm64",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-linuxmusl-x64",
+      "version": "0.35.4",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@img/sharp-wasm32",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-webcontainers-wasm32",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-win32-arm64",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-win32-ia32",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@img/sharp-win32-x64",
+      "version": "0.35.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@ioredis/commands",
+      "version": "1.10.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@isaacs/cliui",
+      "version": "8.0.2",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@lukeed/csprng",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@msgpackr-extract/msgpackr-extract-darwin-arm64",
+      "version": "3.0.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@msgpackr-extract/msgpackr-extract-darwin-x64",
+      "version": "3.0.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@msgpackr-extract/msgpackr-extract-linux-arm64",
+      "version": "3.0.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@msgpackr-extract/msgpackr-extract-linux-arm",
+      "version": "3.0.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@msgpackr-extract/msgpackr-extract-linux-x64",
+      "version": "3.0.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@msgpackr-extract/msgpackr-extract-win32-x64",
+      "version": "3.0.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@napi-rs/lzma-linux-x64-gnu",
+      "version": "1.5.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@nestjs/common",
+      "version": "12.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@nestjs/core",
+      "version": "12.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@nestjs/platform-express",
+      "version": "12.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@next/env",
+      "version": "16.3.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@next/swc-darwin-arm64",
+      "version": "16.3.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@next/swc-darwin-x64",
+      "version": "16.3.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@next/swc-linux-arm64-gnu",
+      "version": "16.3.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@next/swc-linux-arm64-musl",
+      "version": "16.3.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@next/swc-linux-x64-gnu",
+      "version": "16.3.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@next/swc-linux-x64-musl",
+      "version": "16.3.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@next/swc-win32-arm64-msvc",
+      "version": "16.3.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@next/swc-win32-x64-msvc",
+      "version": "16.3.4",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@pkgjs/parseargs",
+      "version": "0.11.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@playwright/test",
+      "version": "1.63.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@prisma/client",
+      "version": "6.19.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@prisma/config",
+      "version": "6.19.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@prisma/debug",
+      "version": "6.19.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@prisma/engines-version",
+      "version": "7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@prisma/engines",
+      "version": "6.19.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@prisma/fetch-engine",
+      "version": "6.19.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@prisma/get-platform",
+      "version": "6.19.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@rollup/rollup-android-arm-eabi",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-android-arm64",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-darwin-arm64",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-darwin-x64",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-freebsd-arm64",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-freebsd-x64",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-arm64-gnu",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-arm64-musl",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-loong64-gnu",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-loong64-musl",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-ppc64-musl",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-riscv64-musl",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-s390x-gnu",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.63.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@rollup/rollup-linux-x64-musl",
+      "version": "4.63.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@rollup/rollup-openbsd-x64",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-openharmony-arm64",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-win32-arm64-msvc",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-win32-ia32-msvc",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.63.1",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@smithy/core",
+      "version": "3.33.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@smithy/credential-provider-imds",
+      "version": "4.5.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@smithy/fetch-http-handler",
+      "version": "5.8.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@smithy/node-http-handler",
+      "version": "4.12.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@smithy/signature-v4",
+      "version": "5.7.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@smithy/types",
+      "version": "4.18.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@standard-schema/spec",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@swc/helpers",
+      "version": "0.5.23",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@tokenizer/inflate",
+      "version": "0.4.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@tokenizer/token",
+      "version": "0.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@turbo/darwin-64",
+      "version": "2.10.12",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@turbo/darwin-arm64",
+      "version": "2.10.12",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@turbo/linux-64",
+      "version": "2.10.12",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@turbo/linux-arm64",
+      "version": "2.10.12",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@turbo/windows-64",
+      "version": "2.10.12",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@turbo/windows-arm64",
+      "version": "2.10.12",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "@types/archiver",
+      "version": "7.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/body-parser",
+      "version": "1.19.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/chai",
+      "version": "5.2.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/connect",
+      "version": "3.4.38",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/cookie-parser",
+      "version": "1.4.10",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/deep-eql",
+      "version": "4.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/estree",
+      "version": "1.0.9",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/express-serve-static-core",
+      "version": "5.1.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/express",
+      "version": "5.0.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/http-errors",
+      "version": "2.0.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/json-schema",
+      "version": "7.0.15",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/multer",
+      "version": "2.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/node",
+      "version": "14.18.63",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/node",
+      "version": "22.20.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/nodemailer",
+      "version": "7.0.12",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/pg",
+      "version": "8.23.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/qs",
+      "version": "6.15.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/range-parser",
+      "version": "1.2.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/react-dom",
+      "version": "19.2.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/react",
+      "version": "19.2.18",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/readdir-glob",
+      "version": "1.1.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/send",
+      "version": "1.2.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@types/serve-static",
+      "version": "2.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/eslint-plugin",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/parser",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/project-service",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/scope-manager",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/tsconfig-utils",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/type-utils",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/types",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/typescript-estree",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/utils",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@typescript-eslint/visitor-keys",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@vitest/expect",
+      "version": "4.1.11",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@vitest/mocker",
+      "version": "4.1.11",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@vitest/pretty-format",
+      "version": "4.1.11",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@vitest/runner",
+      "version": "4.1.11",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@vitest/snapshot",
+      "version": "4.1.11",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@vitest/spy",
+      "version": "4.1.11",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "@vitest/utils",
+      "version": "4.1.11",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "abort-controller",
+      "version": "3.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "accepts",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "acorn-jsx",
+      "version": "5.3.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "acorn",
+      "version": "8.18.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ajv",
+      "version": "6.15.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ansi-regex",
+      "version": "5.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ansi-regex",
+      "version": "6.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ansi-styles",
+      "version": "4.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ansi-styles",
+      "version": "6.2.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "append-field",
+      "version": "1.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "archiver-utils",
+      "version": "2.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "archiver-utils",
+      "version": "3.0.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "archiver-utils",
+      "version": "5.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "archiver",
+      "version": "5.3.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "archiver",
+      "version": "7.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "argparse",
+      "version": "2.0.1",
+      "license": "Python-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "assertion-error",
+      "version": "2.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "async",
+      "version": "3.2.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "axe-core",
+      "version": "4.13.0",
+      "license": "MPL-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "b4a",
+      "version": "1.8.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "balanced-match",
+      "version": "1.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "balanced-match",
+      "version": "4.0.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bare-events",
+      "version": "2.9.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bare-fs",
+      "version": "4.8.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bare-path",
+      "version": "3.1.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bare-stream",
+      "version": "2.13.4",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bare-url",
+      "version": "2.5.4",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "base64-js",
+      "version": "1.5.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "baseline-browser-mapping",
+      "version": "2.11.21",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "big-integer",
+      "version": "1.6.52",
+      "license": "Unlicense",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "binary",
+      "version": "0.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bl",
+      "version": "4.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bluebird",
+      "version": "3.4.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "body-parser",
+      "version": "2.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bowser",
+      "version": "2.14.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "brace-expansion",
+      "version": "1.1.18",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "brace-expansion",
+      "version": "2.1.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "brace-expansion",
+      "version": "5.0.9",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "buffer-crc32",
+      "version": "0.2.13",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "buffer-crc32",
+      "version": "1.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "buffer-from",
+      "version": "1.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "buffer-indexof-polyfill",
+      "version": "1.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "buffer",
+      "version": "5.7.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "buffer",
+      "version": "6.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "buffers",
+      "version": "0.1.1",
+      "license": null,
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bullmq",
+      "version": "5.81.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "busboy",
+      "version": "1.6.0",
+      "license": null,
+      "source": "installed package manifest"
+    },
+    {
+      "package": "bytes",
+      "version": "3.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "c12",
+      "version": "3.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "call-bound",
+      "version": "1.0.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "callsites",
+      "version": "3.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "caniuse-lite",
+      "version": "1.0.30001810",
+      "license": "CC-BY-4.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "chai",
+      "version": "6.2.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "chainsaw",
+      "version": "0.1.0",
+      "license": "MIT/X11",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "chalk",
+      "version": "4.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "chokidar",
+      "version": "4.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "citty",
+      "version": "0.1.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "citty",
+      "version": "0.2.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "client-only",
+      "version": "0.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "cluster-key-slot",
+      "version": "1.1.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "color-convert",
+      "version": "2.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "color-name",
+      "version": "1.1.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "compress-commons",
+      "version": "4.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "compress-commons",
+      "version": "6.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "concat-map",
+      "version": "0.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "concat-stream",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "confbox",
+      "version": "0.2.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "confbox",
+      "version": "0.3.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "consola",
+      "version": "3.4.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "content-disposition",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "content-type",
+      "version": "1.0.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "content-type",
+      "version": "2.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "convert-source-map",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "cookie-parser",
+      "version": "1.4.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "cookie-signature",
+      "version": "1.0.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "cookie-signature",
+      "version": "1.2.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "cookie",
+      "version": "0.7.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "core-util-is",
+      "version": "1.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "cors",
+      "version": "2.8.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "crc-32",
+      "version": "1.2.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "crc32-stream",
+      "version": "4.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "crc32-stream",
+      "version": "6.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "cron-parser",
+      "version": "4.9.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "cross-spawn",
+      "version": "7.0.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "csstype",
+      "version": "3.2.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "csv-parse",
+      "version": "7.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "dayjs",
+      "version": "1.11.23",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "debug",
+      "version": "4.4.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "decimal.js",
+      "version": "10.6.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "deep-is",
+      "version": "0.1.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "deepmerge-ts",
+      "version": "8.0.2",
+      "license": "BSD-3-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "defu",
+      "version": "6.1.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "denque",
+      "version": "2.1.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "depd",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "destr",
+      "version": "2.0.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "detect-libc",
+      "version": "2.1.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "dotenv",
+      "version": "16.6.1",
+      "license": "BSD-2-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "dotenv",
+      "version": "17.4.2",
+      "license": "BSD-2-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "dunder-proto",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "duplexer2",
+      "version": "0.1.4",
+      "license": "BSD-3-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "eastasianwidth",
+      "version": "0.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ee-first",
+      "version": "1.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "effect",
+      "version": "3.21.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "emoji-regex",
+      "version": "8.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "emoji-regex",
+      "version": "9.2.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "empathic",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "encodeurl",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "end-of-stream",
+      "version": "1.4.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "es-define-property",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "es-errors",
+      "version": "1.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "es-module-lexer",
+      "version": "2.3.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "es-object-atoms",
+      "version": "1.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "esbuild",
+      "version": "0.28.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "escape-html",
+      "version": "1.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "escape-string-regexp",
+      "version": "4.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "eslint-scope",
+      "version": "8.4.0",
+      "license": "BSD-2-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "eslint-visitor-keys",
+      "version": "3.4.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "eslint-visitor-keys",
+      "version": "4.2.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "eslint-visitor-keys",
+      "version": "5.0.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "eslint",
+      "version": "9.39.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "espree",
+      "version": "10.4.0",
+      "license": "BSD-2-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "esquery",
+      "version": "1.7.0",
+      "license": "BSD-3-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "esrecurse",
+      "version": "4.3.0",
+      "license": "BSD-2-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "estraverse",
+      "version": "5.3.0",
+      "license": "BSD-2-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "estree-walker",
+      "version": "3.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "esutils",
+      "version": "2.0.3",
+      "license": "BSD-2-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "etag",
+      "version": "1.8.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "event-target-shim",
+      "version": "5.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "events-universal",
+      "version": "1.0.1",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "events",
+      "version": "3.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "exceljs",
+      "version": "4.4.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "expect-type",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "express-rate-limit",
+      "version": "8.7.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "express",
+      "version": "5.2.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "exsolve",
+      "version": "1.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fast-check",
+      "version": "3.23.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fast-csv",
+      "version": "4.3.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fast-deep-equal",
+      "version": "3.1.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fast-fifo",
+      "version": "1.3.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fast-json-stable-stringify",
+      "version": "2.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fast-levenshtein",
+      "version": "2.0.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fast-safe-stringify",
+      "version": "2.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fdir",
+      "version": "6.5.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "file-entry-cache",
+      "version": "8.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "file-type",
+      "version": "22.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "finalhandler",
+      "version": "2.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "find-up",
+      "version": "5.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "flat-cache",
+      "version": "4.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "flatted",
+      "version": "3.4.4",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "foreground-child",
+      "version": "3.3.1",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "forwarded",
+      "version": "0.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fresh",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fs-constants",
+      "version": "1.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fs.realpath",
+      "version": "1.0.0",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "fsevents",
+      "version": "2.3.3",
+      "license": null,
+      "source": "not installed on this platform"
+    },
+    {
+      "package": "fstream",
+      "version": "1.0.12",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "function-bind",
+      "version": "1.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "get-intrinsic",
+      "version": "1.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "get-proto",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "giget",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "glob-parent",
+      "version": "6.0.2",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "glob",
+      "version": "10.5.0",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "glob",
+      "version": "7.2.3",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "globals",
+      "version": "14.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "gopd",
+      "version": "1.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "graceful-fs",
+      "version": "4.2.11",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "has-flag",
+      "version": "4.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "has-symbols",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "hasown",
+      "version": "2.0.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "helmet",
+      "version": "8.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "http-errors",
+      "version": "2.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "iconv-lite",
+      "version": "0.7.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ieee754",
+      "version": "1.2.1",
+      "license": "BSD-3-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ignore",
+      "version": "5.3.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ignore",
+      "version": "7.0.9",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "immediate",
+      "version": "3.0.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "import-fresh",
+      "version": "3.3.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "imurmurhash",
+      "version": "0.1.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "inflight",
+      "version": "1.0.6",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "inherits",
+      "version": "2.0.4",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ioredis",
+      "version": "5.11.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ip-address",
+      "version": "10.7.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ipaddr.js",
+      "version": "1.9.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "is-extglob",
+      "version": "2.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "is-fullwidth-code-point",
+      "version": "3.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "is-glob",
+      "version": "4.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "is-promise",
+      "version": "4.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "is-stream",
+      "version": "2.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "isarray",
+      "version": "1.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "isexe",
+      "version": "2.0.0",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "iterare",
+      "version": "1.2.1",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "jackspeak",
+      "version": "3.4.3",
+      "license": "BlueOak-1.0.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "jiti",
+      "version": "2.7.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "jose",
+      "version": "6.2.12",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "js-yaml",
+      "version": "4.3.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "json-buffer",
+      "version": "3.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "json-schema-traverse",
+      "version": "0.4.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "json-stable-stringify-without-jsonify",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "jszip",
+      "version": "3.10.2",
+      "license": "(MIT OR GPL-3.0-or-later)",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "keyv",
+      "version": "4.5.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lazystream",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "levn",
+      "version": "0.4.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lie",
+      "version": "3.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "listenercount",
+      "version": "1.0.1",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "load-esm",
+      "version": "1.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "locate-path",
+      "version": "6.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.defaults",
+      "version": "4.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.difference",
+      "version": "4.5.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.escaperegexp",
+      "version": "4.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.flatten",
+      "version": "4.4.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.groupby",
+      "version": "4.6.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.isboolean",
+      "version": "3.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.isequal",
+      "version": "4.5.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.isfunction",
+      "version": "3.0.9",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.isnil",
+      "version": "4.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.isplainobject",
+      "version": "4.0.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.isundefined",
+      "version": "3.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.merge",
+      "version": "4.6.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.union",
+      "version": "4.6.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash.uniq",
+      "version": "4.5.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lodash",
+      "version": "4.18.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lru-cache",
+      "version": "10.4.3",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "lucide-react",
+      "version": "1.43.0",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "luxon",
+      "version": "3.7.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "magic-string",
+      "version": "0.30.21",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "math-intrinsics",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "media-typer",
+      "version": "0.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "media-typer",
+      "version": "1.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "merge-descriptors",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "mime-db",
+      "version": "1.52.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "mime-db",
+      "version": "1.54.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "mime-types",
+      "version": "2.1.35",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "mime-types",
+      "version": "3.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "minimatch",
+      "version": "10.2.6",
+      "license": "BlueOak-1.0.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "minimatch",
+      "version": "3.1.5",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "minimatch",
+      "version": "5.1.9",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "minimatch",
+      "version": "9.0.9",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "minimist",
+      "version": "1.2.8",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "minipass",
+      "version": "7.1.3",
+      "license": "BlueOak-1.0.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "mkdirp",
+      "version": "0.5.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "msgpackr-extract",
+      "version": "3.0.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "msgpackr",
+      "version": "2.0.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "multer",
+      "version": "2.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "nanoid",
+      "version": "3.3.18",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "natural-compare",
+      "version": "1.4.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "negotiator",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "next",
+      "version": "16.3.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "node-abort-controller",
+      "version": "3.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "node-fetch-native",
+      "version": "1.6.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "node-gyp-build-optional-packages",
+      "version": "5.2.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "nodemailer",
+      "version": "9.1.1",
+      "license": "MIT-0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "normalize-path",
+      "version": "3.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "nypm",
+      "version": "0.6.10",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "object-assign",
+      "version": "4.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "object-inspect",
+      "version": "1.13.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "obug",
+      "version": "2.2.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ohash",
+      "version": "2.0.12",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "on-finished",
+      "version": "2.4.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "once",
+      "version": "1.4.0",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "optionator",
+      "version": "0.9.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "p-limit",
+      "version": "3.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "p-locate",
+      "version": "5.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "package-json-from-dist",
+      "version": "1.0.1",
+      "license": "BlueOak-1.0.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "pako",
+      "version": "1.0.11",
+      "license": "(MIT AND Zlib)",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "parent-module",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "parseurl",
+      "version": "1.3.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "path-exists",
+      "version": "4.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "path-is-absolute",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "path-key",
+      "version": "3.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "path-scurry",
+      "version": "1.11.1",
+      "license": "BlueOak-1.0.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "path-to-regexp",
+      "version": "8.4.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "pathe",
+      "version": "2.0.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "perfect-debounce",
+      "version": "1.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "pg-int8",
+      "version": "1.0.1",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "pg-protocol",
+      "version": "1.16.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "pg-types",
+      "version": "2.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "picocolors",
+      "version": "1.1.1",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "picomatch",
+      "version": "4.0.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "pkg-types",
+      "version": "2.3.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "playwright-core",
+      "version": "1.63.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "playwright",
+      "version": "1.63.0",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "postcss",
+      "version": "8.5.23",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "postcss",
+      "version": "8.5.28",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "postgres-array",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "postgres-bytea",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "postgres-date",
+      "version": "1.0.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "postgres-interval",
+      "version": "1.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "prelude-ls",
+      "version": "1.2.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "prettier",
+      "version": "3.9.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "prisma",
+      "version": "6.19.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "process-nextick-args",
+      "version": "2.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "process",
+      "version": "0.11.10",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "proxy-addr",
+      "version": "2.0.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "punycode",
+      "version": "2.3.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "pure-rand",
+      "version": "6.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "qs",
+      "version": "6.16.0",
+      "license": "BSD-3-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "range-parser",
+      "version": "1.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "raw-body",
+      "version": "3.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "rc9",
+      "version": "2.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "react-dom",
+      "version": "19.2.8",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "react",
+      "version": "19.2.8",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "readable-stream",
+      "version": "2.3.8",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "readable-stream",
+      "version": "3.6.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "readable-stream",
+      "version": "4.7.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "readdir-glob",
+      "version": "1.1.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "readdirp",
+      "version": "4.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "redis-errors",
+      "version": "1.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "redis-parser",
+      "version": "3.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "reflect-metadata",
+      "version": "0.2.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "resolve-from",
+      "version": "4.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "rimraf",
+      "version": "2.7.1",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "rollup",
+      "version": "4.63.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "router",
+      "version": "2.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "rxjs",
+      "version": "7.8.2",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "safe-buffer",
+      "version": "5.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "safe-buffer",
+      "version": "5.2.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "safer-buffer",
+      "version": "2.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "saxes",
+      "version": "5.0.1",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "scheduler",
+      "version": "0.27.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "semver",
+      "version": "7.8.5",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "send",
+      "version": "1.2.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "serve-static",
+      "version": "2.2.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "setimmediate",
+      "version": "1.0.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "setprototypeof",
+      "version": "1.2.0",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "sharp",
+      "version": "0.35.4",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "shebang-command",
+      "version": "2.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "shebang-regex",
+      "version": "3.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "side-channel-list",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "side-channel-map",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "side-channel-weakmap",
+      "version": "1.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "side-channel",
+      "version": "1.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "siginfo",
+      "version": "2.0.0",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "signal-exit",
+      "version": "4.1.0",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "source-map-js",
+      "version": "1.2.1",
+      "license": "BSD-3-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "stackback",
+      "version": "0.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "standard-as-callback",
+      "version": "2.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "statuses",
+      "version": "2.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "std-env",
+      "version": "4.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "streamsearch",
+      "version": "1.1.0",
+      "license": null,
+      "source": "installed package manifest"
+    },
+    {
+      "package": "streamx",
+      "version": "2.28.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "string-width",
+      "version": "4.2.3",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "string-width",
+      "version": "5.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "string_decoder",
+      "version": "1.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "string_decoder",
+      "version": "1.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "strip-ansi",
+      "version": "6.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "strip-ansi",
+      "version": "7.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "strip-json-comments",
+      "version": "3.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "strtok3",
+      "version": "10.3.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "styled-jsx",
+      "version": "5.1.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "supports-color",
+      "version": "7.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tar-stream",
+      "version": "2.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tar-stream",
+      "version": "3.2.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "teex",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "text-decoder",
+      "version": "1.2.7",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tinybench",
+      "version": "2.9.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tinyexec",
+      "version": "1.3.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tinyglobby",
+      "version": "0.2.17",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tinyrainbow",
+      "version": "3.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tmp",
+      "version": "0.2.7",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "toidentifier",
+      "version": "1.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "token-types",
+      "version": "6.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "traverse",
+      "version": "0.3.9",
+      "license": "MIT/X11",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "ts-api-utils",
+      "version": "2.5.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tslib",
+      "version": "2.8.1",
+      "license": "0BSD",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "tsx",
+      "version": "4.23.13",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "turbo",
+      "version": "2.10.12",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "type-check",
+      "version": "0.4.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "type-is",
+      "version": "1.6.18",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "type-is",
+      "version": "2.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "typedarray",
+      "version": "0.0.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "typescript-eslint",
+      "version": "8.70.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "typescript",
+      "version": "5.9.3",
+      "license": "Apache-2.0",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "uid",
+      "version": "2.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "uint8array-extras",
+      "version": "1.5.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "undici-types",
+      "version": "6.21.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "unpipe",
+      "version": "1.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "unzipper",
+      "version": "0.10.14",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "uri-js",
+      "version": "4.4.1",
+      "license": "BSD-2-Clause",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "util-deprecate",
+      "version": "1.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "uuid",
+      "version": "11.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "vary",
+      "version": "1.1.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "vite",
+      "version": "7.3.6",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "vitest",
+      "version": "4.1.11",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "which",
+      "version": "2.0.2",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "why-is-node-running",
+      "version": "2.3.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "word-wrap",
+      "version": "1.2.5",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "wrap-ansi",
+      "version": "7.0.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "wrap-ansi",
+      "version": "8.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "wrappy",
+      "version": "1.0.2",
+      "license": "ISC",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "xmlchars",
+      "version": "2.2.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "xtend",
+      "version": "4.0.2",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "yocto-queue",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "zip-stream",
+      "version": "4.1.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "zip-stream",
+      "version": "6.0.1",
+      "license": "MIT",
+      "source": "installed package manifest"
+    },
+    {
+      "package": "zod",
+      "version": "4.5.4",
+      "license": "MIT",
+      "source": "installed package manifest"
+    }
+  ]
+}

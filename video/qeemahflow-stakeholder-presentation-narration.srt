@@ -1,0 +1,354 @@
+1
+00:00:00,450 --> 00:00:03,612
+What if every step of an
+ICV assessment lived in one connected
+
+2
+00:00:03,624 --> 00:00:09,579
+workspace Welcome to QeemahFlow Let's follow
+Al Noor Technical Services from company
+
+3
+00:00:09,591 --> 00:00:15,412
+setup and financial evidence through AI-assisted
+review to the final certificate handover
+
+4
+00:00:17,383 --> 00:00:22,235
+First Amal registers the company profile
+in QeemahFlow She enters the legal
+
+5
+00:00:22,248 --> 00:00:28,314
+name trade license emirate and authorized
+representative Al Noor is our illustrative
+
+6
+00:00:28,350 --> 00:00:33,093
+Abu Dhabi services business This creates
+its profile in the platform it
+
+7
+00:00:33,105 --> 00:00:35,532
+does not register a new business
+with the government
+
+8
+00:00:37,483 --> 00:00:41,294
+Now let's open a case Amal
+selects Al Noor and the twenty
+
+9
+00:00:41,306 --> 00:00:47,973
+twenty-five reporting period Employees supplier purchases
+and export revenue determine the evidence
+
+10
+00:00:47,985 --> 00:00:52,936
+checklist The company reports eighteen point
+four five million dirhams in revenue
+
+11
+00:00:53,181 --> 00:00:57,470
+with forty-three employees Everything that follows
+belongs to this case
+
+12
+00:00:59,417 --> 00:01:04,079
+Before the review begins Amal chooses
+who can access the case She
+
+13
+00:01:04,092 --> 00:01:09,129
+can explore certifying-body profiles and follow
+the official directory link to verify
+
+14
+00:01:09,142 --> 00:01:14,542
+their details For this illustrative journey
+we use Horizon Assurance a fictional
+
+15
+00:01:14,554 --> 00:01:20,267
+reviewer workspace Amal specifies the purpose
+limits access to thirty days and
+
+16
+00:01:20,292 --> 00:01:25,554
+gives explicit consent The invitation shares
+this case not the company's entire
+
+17
+00:01:25,567 --> 00:01:26,292
+workspace
+
+
+18
+00:01:28,283 --> 00:01:32,871
+With the case ready we add
+the evidence Select a requirement choose
+
+19
+00:01:32,883 --> 00:01:38,633
+the supporting file and upload The
+complete package includes fourteen schedules financial
+
+20
+00:01:38,646 --> 00:01:45,396
+statements supplier spending payroll assets and
+revenue records among others Originals are
+
+21
+00:01:45,408 --> 00:01:51,321
+retained and scanned before processing Extracted
+values keep their source references making
+
+22
+00:01:51,333 --> 00:01:53,733
+it easier to check where each
+number came from
+
+23
+00:01:55,717 --> 00:02:00,054
+Here's an important distinction an extracted
+number is not an approved number
+
+24
+00:02:00,417 --> 00:02:04,817
+Amal opens a value checks the
+supporting evidence and records her review
+
+25
+00:02:04,829 --> 00:02:09,667
+reason The remaining values go through
+the same review process That creates
+
+26
+00:02:09,679 --> 00:02:14,917
+a traceable preparation record before the
+certifying body makes its own independent
+
+27
+00:02:14,929 --> 00:02:15,579
+assessment
+
+
+28
+00:02:17,550 --> 00:02:23,800
+Next we run validation The system
+checks identity dates completeness and financial
+
+29
+00:02:23,812 --> 00:02:29,575
+reconciliation Any exceptions remain visible rather
+than disappearing behind a readiness score
+
+30
+00:02:29,937 --> 00:02:35,750
+You'll also see outstanding practitioner requirements
+Those still need attention passing automated
+
+31
+00:02:35,762 --> 00:02:38,800
+checks is not the same as
+receiving certification
+
+32
+00:02:40,783 --> 00:02:45,358
+Now we can see the estimated
+result forty-five point six two percent
+
+33
+00:02:45,733 --> 00:02:52,421
+The calculation brings together weighted supplier
+spending Emirati and expatriate costs investment
+
+34
+00:02:52,782 --> 00:02:58,517
+workforce and applicable bonus components The
+breakdown shows how the inputs contribute
+
+35
+00:02:58,891 --> 00:03:03,955
+This illustrative result was checked against
+the September twenty twenty-five workbook It
+
+36
+00:03:03,968 --> 00:03:09,483
+remains an estimate subject to the
+applicable rules and practitioner review not
+
+37
+00:03:09,509 --> 00:03:11,146
+an officially awarded score
+
+
+38
+00:03:13,150 --> 00:03:17,875
+Once the package is prepared we
+lock a snapshot Sara performs the
+
+39
+00:03:17,912 --> 00:03:22,337
+independent review and Layla signs on
+behalf of the company These are
+
+40
+00:03:22,350 --> 00:03:27,612
+separate decisions recorded against the same
+evidence version The certifying body can
+
+41
+00:03:27,625 --> 00:03:30,387
+now see exactly what the company
+reviewed and signed
+
+42
+00:03:32,383 --> 00:03:37,421
+Now Yousef accepts the invitation and
+opens the AI review assistant He
+
+43
+00:03:37,433 --> 00:03:42,483
+chooses a focused reporting-period check and
+starts it manually The local model
+
+44
+00:03:42,496 --> 00:03:47,308
+compares selected evidence passages with the
+case information This is a real
+
+45
+00:03:47,321 --> 00:03:51,646
+model run in the application not
+a scripted result Its purpose is
+
+46
+00:03:51,658 --> 00:03:55,683
+to help the reviewer focus attention
+not to approve evidence or award
+
+47
+00:03:55,696 --> 00:03:56,533
+a certificate
+
+
+48
+00:03:58,517 --> 00:04:03,879
+The result is now available inside
+the private certifying-body workspace Yousef can
+
+49
+00:04:03,892 --> 00:04:08,222
+inspect what was covered and where
+the limitations are When findings are
+
+50
+00:04:08,235 --> 00:04:13,170
+returned he can review the cited
+evidence keep an internal note dismiss
+
+51
+00:04:13,183 --> 00:04:17,745
+a finding or explicitly send an
+edited question to the company No
+
+52
+00:04:17,758 --> 00:04:22,513
+observations means only that none were
+found in those excerpts This assistant
+
+53
+00:04:22,526 --> 00:04:25,052
+still requires independent validation
+
+
+54
+00:04:27,050 --> 00:04:32,312
+The reviewer remains in control Here
+Yousef asks whether the payroll total
+
+55
+00:04:32,325 --> 00:04:37,050
+agrees with the supporting records Amal
+confirms four point nine eight million
+
+56
+00:04:37,062 --> 00:04:42,225
+dirhams Yousef checks the response against
+the payroll and employee schedules then
+
+57
+00:04:42,237 --> 00:04:46,300
+resolves the question The exchange stays
+attached to the case so the
+
+58
+00:04:46,312 --> 00:04:48,850
+context isn't lost in separate emails
+
+
+59
+00:04:50,850 --> 00:04:55,914
+With the review recorded the certifying
+body submits the assessment and receives
+
+60
+00:04:55,927 --> 00:05:01,238
+the estimated result This environment simulates
+that exchange it does not send
+
+61
+00:05:01,251 --> 00:05:06,122
+a submission to MoIAT In a
+live engagement the authorized body would
+
+62
+00:05:06,135 --> 00:05:10,027
+complete the official assessment and issuance
+process separately
+
+63
+00:05:12,017 --> 00:05:17,529
+And finally the handover The reviewer
+uploads the certificate file After scanning
+
+64
+00:05:17,542 --> 00:05:22,154
+and storage Amal can retrieve it
+from the company workspace Let's open
+
+65
+00:05:22,167 --> 00:05:28,167
+the actual downloaded PDF company details
+reporting period and estimated score are
+
+66
+00:05:28,229 --> 00:05:33,592
+all visible This watermarked specimen is
+not an officially issued certificate but
+
+67
+00:05:33,617 --> 00:05:36,279
+it shows the complete document-delivery experience
+
+
+68
+00:05:38,317 --> 00:05:44,603
+That's the journey one company profile
+one case controlled collaboration traceable evidence
+
+69
+00:05:44,812 --> 00:05:49,321
+and a clear handover AI helps
+focus the review while people keep
+
+70
+00:05:49,333 --> 00:05:55,522
+the decisions For stakeholders the value
+is simple less fragmented information clearer
+
+71
+00:05:55,534 --> 00:06:00,166
+accountability and a workflow that connects
+the company with its certifying body
