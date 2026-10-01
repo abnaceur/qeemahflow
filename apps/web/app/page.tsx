@@ -486,6 +486,10 @@ export default function Page() {
                 'طريقة أكثر وضوحاً وترابطاً لإعداد ملف القيمة الوطنية المضافة. اجمع مستنداتك وبياناتك وجهة التصديق في مساحة عمل واحدة.',
               )}
             </p>
+            <a className="btn secondary" href="/landing.html">
+              {tr('Explore the product overview', 'استكشف نظرة عامة على المنتج')}
+              <ArrowUpRight size={16} />
+            </a>
             <div className="landing-points">
               {[
                 [FolderOpen, 'Evidence in one place', 'مستندات في مكان واحد'],

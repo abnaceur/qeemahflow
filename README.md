@@ -17,6 +17,8 @@ docker compose up --build -d
 
 Open **http://localhost:3000**. Select fictional Amal Hassan to explore the company workspace, Sara Mansour for independent review, Layla for declaration signing, and Yousef Ali for CB review. The sign-in and registration links use the local Keycloak service with email verification and TOTP. New accounts acknowledge the local POC conditions before entering a workspace. Verification emails appear in **http://localhost:28825** (Mailpit).
 
+The QeemahFlow product landing page is at **http://localhost:3000/landing.html**. Its pilot contact form prepares an email draft; visitors send it from their own email app. The page links back to the local workspace demo.
+
 The local demo account selector grants synthetic access and must be disabled before any customer pilot. Use fictional data only. The seed is idempotent and preserves existing edits. Keep `.env` and the evidence encryption key outside Git and retain the key separately with backups.
 
 Published ports bind to loopback: web 3000, API 4110, identity 28888, mail UI 28825 / SMTP 28125, PostgreSQL 5438, S3 9100, OCR worker 8100, Redis 6388 and scanner 3310. The original MinIO volume is preserved under an optional recovery profile; default S3 storage is SeaweedFS (ADR 005).
