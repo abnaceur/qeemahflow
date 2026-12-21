@@ -1,5 +1,21 @@
 # QeemahFlow
 
+A bilingual workspace for UAE companies preparing In-Country Value evidence.
+
+<p align="center">
+  <img src="docs/portfolio/qeemahflow.webp" width="552" alt="An open teal folder with a magnifier checking a document.">
+</p>
+
+Choose an In-Country Value calculation and follow it back to the record behind it. The company team can resolve missing evidence before sharing a package with its reviewer.
+
+The bilingual prototype supports preparation and collaboration. A certifying body makes the official decision. The walkthrough uses a fictional company and sample financial records.
+
+`TypeScript` · `Python` · `Docling` · `PostgreSQL` · `Redis`
+
+[Demo · 5:10](https://github.com/abnaceur/personal-website/blob/main/public/film/qeemahflow.mp4) (private portfolio access) · [Run locally](#run-locally)
+
+## Project notes
+
 An independent bilingual ICV preparation and certifying-body collaboration POC for UAE companies. Original navy, teal and sand branding; English/Arabic responsive layouts; local document processing; evidence-linked calculations with controlled rule activation.
 
 The application implements company onboarding, evidence preparation, review and official-platform handoff. **It does not issue ICV certificates.** The retrieved September 2025 workbook has eight passing calculation reference fixtures. The national formula remains a draft until an authorised practitioner reviews it and two distinct administrators approve activation. Preliminary preparation and CB collaboration work while that gate is closed.
