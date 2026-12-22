@@ -1,5 +1,7 @@
 # Controlled source register
 
+> The source edition uses fictional directory contacts, reserved example email addresses and no personal phone numbers. Recorded page checksums refer to the original references only.
+
 Retrieved 2026-09-09. Discovery is not practitioner approval; newer publications may exist. Never auto-activate a changed resource.
 
 | Resource                                          | Source                                                                                                              | Retrieval / verification                                                                                                             |

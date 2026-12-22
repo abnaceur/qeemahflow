@@ -1,28 +1,29 @@
 # QeemahFlow
 
-A bilingual workspace for UAE companies preparing In-Country Value evidence.
+A bilingual workspace for UAE companies preparing In-Country Value evidence. Pick a calculation and follow it back to the supporting record, from the first upload through independent review.
 
 <p align="center">
   <img src="docs/portfolio/qeemahflow.webp" width="552" alt="An open teal folder with a magnifier checking a document.">
 </p>
 
-Choose an In-Country Value calculation and follow it back to the record behind it. The company team can resolve missing evidence before sharing a package with its reviewer.
+[Watch the 5:10 walkthrough](docs/portfolio/qeemahflow.mp4) · [English captions](docs/portfolio/qeemahflow.vtt) · [Run locally](#run-locally) · [Verification report](docs/testing/complete-demo.md)
 
-The bilingual prototype supports preparation and collaboration. A certifying body makes the official decision. The walkthrough uses a fictional company and sample financial records.
+## Follow one case
 
-`TypeScript` · `Python` · `Docling` · `PostgreSQL` · `Redis`
+| Perspective | What to try |
+| --- | --- |
+| Company owner | Upload the fictional Al Noor evidence pack and check which requirements still need a document. |
+| Independent reviewer | Inspect the source behind a figure and resolve inconsistencies before handoff. |
+| Signatory | Approve a specific version of the package and grant time-limited access. |
+| Certifying body | Raise a question about a figure and follow the answer back to its evidence. |
 
-[Demo · 5:10](https://github.com/abnaceur/personal-website/blob/main/public/film/qeemahflow.mp4) (private portfolio access) · [Run locally](#run-locally)
+The prototype supports preparation and collaboration in English and Arabic. The walkthrough uses simulated data and a fictional review team. An authorized certifying body handles the official process. The application does not issue official certificates.
 
-## Project notes
-
-An independent bilingual ICV preparation and certifying-body collaboration POC for UAE companies. Original navy, teal and sand branding; English/Arabic responsive layouts; local document processing; evidence-linked calculations with controlled rule activation.
-
-The application implements company onboarding, evidence preparation, review and official-platform handoff. **It does not issue ICV certificates.** The retrieved September 2025 workbook has eight passing calculation reference fixtures. The national formula remains a draft until an authorised practitioner reviews it and two distinct administrators approve activation. Preliminary preparation and CB collaboration work while that gate is closed.
+The example directory retains organization names for context. Contact names and email addresses are synthetic, and personal phone numbers have been removed. Consult the [official directory](https://moiat.gov.ae/en/open-data/national-icv) for current details. The [source register](docs/compliance/source-register.md) describes the original references.
 
 ## Run locally
 
-Completed demo: [video and walkthrough](video/COMPLETE-DEMO.md), [company evidence pack](demo-assets/al-noor-complete/company-evidence-pack.pdf), and [verification report](docs/testing/complete-demo.md). The isolated demo calculator produces **45.6200%** for the fictional fixture, matching an independent recalculation in the official workbook. It supports simulated CB submission and sample certificate upload without enabling official scoring or issuance. The UI also displays the 25-entry public CB directory as a dated informational snapshot.
+Explore the [recorded walkthrough](docs/portfolio/qeemahflow.mp4), [company evidence pack](demo-assets/al-noor-complete/company-evidence-pack.pdf), and [verification report](docs/testing/complete-demo.md). The isolated demo calculator produces **45.6200%** for the fictional fixture, matching an independent recalculation in the official workbook. It supports simulated CB submission and sample certificate upload without enabling official scoring or issuance. The UI also displays the 25-entry public CB directory as a dated informational snapshot.
 
 Use Docker Compose, Node 22 for host tooling, and at least 8 GB available RAM. First startup downloads images, dependencies and ClamAV signatures. No hosted AI service is required.
 
@@ -33,7 +34,7 @@ docker compose up --build -d
 
 Open **http://localhost:3000**. Select fictional Amal Hassan to explore the company workspace, Sara Mansour for independent review, Layla for declaration signing, and Yousef Ali for CB review. The sign-in and registration links use the local Keycloak service with email verification and TOTP. New accounts acknowledge the local POC conditions before entering a workspace. Verification emails appear in **http://localhost:28825** (Mailpit).
 
-The QeemahFlow product landing page is at **http://localhost:3000/landing.html**. Its pilot contact form prepares an email draft; visitors send it from their own email app. The page links back to the local workspace demo.
+The QeemahFlow product landing page is at **http://localhost:3000/landing.html**. Its pilot contact form prepares an email draft. Visitors send it from their own email app. The page links back to the local workspace demo.
 
 The local demo account selector grants synthetic access and must be disabled before any customer pilot. Use fictional data only. The seed is idempotent and preserves existing edits. Keep `.env` and the evidence encryption key outside Git and retain the key separately with backups.
 
